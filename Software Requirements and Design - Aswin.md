@@ -74,6 +74,73 @@ This documentation provides an overview of the development process and the solut
 
 ## **2. Assumptions, Constraints, Schedule and Design**
 
+### **A.Constraints**
+
+- **Azure Resource Deployment**: 
+
+   - Follows Microsoft Azure deployment schemas and cloud-native best practices.
+   - GitHub Actions orchestrates resource deployment, adhering to Azure’s formats.
+   - High traffic periods on Azure led to resource deployment failures and delays, requiring resource management strategies for optimized deployment.
+
+- **Time and Budget Constraints**:
+
+- **Project Deadline**: 
+   - Fixed delivery date: October 15th, 2023, 23:59.
+   - Limited by the resource group assigned to developers.
+- **Budget**: 
+   - Operates within predefined limits (set by the instructor), considering resource allocation and licensing costs.
+
+### Tech Stack Constraints:
+- **Backend**: 
+   - Flask for the backend.
+   - PostgreSQL for persistent data storage.
+- **Frontend**: 
+   - Vue.js for building webpages and managing user interactions.
+- **Infrastructure**: 
+   - Azure Bicep for managing resource deployment on the Azure cloud platform.
+   - GitHub for version control and hosting code.
+   - GitHub Actions for automating resource deployment.
+- **Learning Curve**: 
+   - Adoption of a new tech stack, including Flask, PostgreSQL, Vue.js, Azure Bicep, and GitHub, introduced a learning curve but enhanced knowledge and skills.
+
+### Standards Imposed on the Solution:
+- **Deployment**: 
+   - Must be deployed on the Microsoft Azure cloud platform, following Azure's best practices for cloud-native applications.
+   - Uses GitHub Actions for continuous integration and deployment, aligning with GitHub’s recommended workflows.
+
+### **B.Schedule**
+
+- **Fixed Deadline**: 
+   - October 15th, 2023, 23:59.
+
+### Preferred Software Programming Languages:
+- **Frontend**: 
+   - Vue.js.
+- **Backend**: 
+   - Python with Flask.
+
+### Required Development Tools:
+- **Frontend Development**: 
+   - Vue.js.
+- **Backend Development**: 
+   - Python with Flask.
+- **CI/CD Workflows**: 
+   - GitHub Actions.
+
+### Security Requirements:
+- **Compliance**: 
+   - Follow Azure’s security protocols for secure data handling, access control, and encryption.
+
+### Potential Risks:
+- **Challenges**: 
+   - Integration issues with Azure services.
+   - Possible budget overruns.
+   - Unforeseen issues with third-party libraries or services.
+
+### Policy and Regulation:
+- **Compliance**: 
+   - Adherence to data privacy, security policies, and other legal regulations.
+
 ### General System Description
 
 ### Key Features and Capabilities:
