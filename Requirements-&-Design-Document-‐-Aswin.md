@@ -39,11 +39,11 @@ This documentation provides an overview of the development process and the solut
 
     * Brief overview of features includes : 
 
-        - a. User Information 
-        - b. Create a new account. 
-        - c. Search for a user with their ID. 
-        - d. Update user information with their ID. 
-        - e. Delete a user with their ID. 
+        a. User Information 
+        b. Create a new account. 
+        c. Search for a user with their ID. 
+        d. Update user information with their ID. 
+        e. Delete a user with their ID. 
 
     * User Info Required for the Upgrade: 
 
