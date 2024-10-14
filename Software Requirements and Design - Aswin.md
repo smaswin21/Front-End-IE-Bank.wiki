@@ -2,7 +2,6 @@
 
 1. [Introduction](#1-introduction)
 2. [Assumptions, Constraints, Schedule and Design](#2-assumptions-constraints-schedule-and-design)
-3. [General System Description](#3-general-system-description)
    - a. [System](#a-system)
    - b. [System Environments and Modes](#b-system-environments-and-modes)
    - c. [Schedule](#c-schedule)
@@ -11,6 +10,9 @@
    - f. [Security Requirements](#f-security-requirements)
    - g. [Potential Risks](#g-potential-risks)
    - h. [Policy and Regulation](#h-policy-and-regulation)
+3. [General System Description](#3-general-system-description)
+   - a. [System Context](#a-system-context)
+   - b. [System Environments and Modes](#b-system-environments-and-modes)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Non-functional Requirements](#6-non-functional-requirements)
