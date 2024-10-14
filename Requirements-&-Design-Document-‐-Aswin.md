@@ -37,7 +37,7 @@ This documentation provides an overview of the development process and the solut
 
 - **Key Features and Capabilities**
 
-    * Brief overview of features includes : 
+    * **Brief overview of features includes :**
 
         a. User Information 
 
@@ -46,21 +46,27 @@ This documentation provides an overview of the development process and the solut
         c. Search for a user with their ID. 
 
         d. Update user information with their ID. 
-        
+
         e. Delete a user with their ID. 
 
-    * User Info Required for the Upgrade: 
+    * **User Info Required for the Upgrade:**
 
         - Includes a homepage accessible from the root URL. 
         - Option for users to specify the country when creating a new bank account.
 
-    * User Acceptance Testing (UAT) Environment:
+    * **User Acceptance Testing (UAT) Environment:**
         - The software now supports a dedicated testing environment replicating the production environment. This allows for thorough testing of new features before they are deployed to production.
 
-    * Version Control (leveraging Github Workflows):
+    * **Version Control (leveraging Github Workflows):**
         - The application leverages GitHub workflows to improve the version control. This implementation ensures more efficient deployment processes.
 
 - **Objectives(Software Project Goals)**
+
+    *   Improve user experience by designing a user-friendly home page and adding supporting fields in bank account information.
+
+    *   Address technical debt by applying industry best practices, including comprehensive unit and functional testing.
+
+    *   Ensures a smooth transition from the UAT environment to production, enabling seamless deployment and operation.
 
 ### General System Description
 
