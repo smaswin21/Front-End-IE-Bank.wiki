@@ -23,6 +23,10 @@
 
 Welcome to the documentation of the bank account management system, a project with the IT development department at IE Bank Corp. This initiative was driven by the need to enhance our banking services and improve the user experience.
 
+This documentation provides an overview of the development process and the solutions implemented to meet these goals. Thank you for exploring this journey into banking technology.
+
+<img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="600"/>
+
 ### **A. Product Description**
 
 - **Why the software is being developed?**
@@ -44,12 +48,13 @@ Welcome to the documentation of the bank account management system, a project wi
     - Includes a homepage accessible from the root URL. 
     - Option for users to specify the country when creating a new bank account.
 
-    * 
-In addition to these enhancements, I addressed technical debt by writing a Software Requirements Specification, implementing unit and functional tests for the backend API, adopting GitHub Flow for version control, and deploying the system to a User Acceptance Testing (UAT) environment.
+    * User Acceptance Testing (UAT) Environment:
+    - The software now supports a dedicated testing environment replicating the production environment. This allows for thorough testing of new features before they are deployed to production.
 
-This documentation provides an overview of the development process and the solutions implemented to meet these goals. Thank you for exploring this journey into banking technology.
+    * Version Control (leveraging Github Workflows):
+    - The application leverages GitHub workflows to improve the version control. This implementation ensures more efficient deployment processes.
 
-<img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="600"/>
+- **Objectives(Software Project Goals)**
 
 ### General System Description
 
