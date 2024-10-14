@@ -62,7 +62,7 @@ This documentation provides an overview of the development process and the solut
     * **Version Control (leveraging Github Workflows):**
         - The application leverages GitHub workflows to improve the version control. This implementation ensures more efficient deployment processes.
 
-- **Objectives(Software Project Goals)**
+- **Objectives (Software Project Goals)**
 
     *   Improve user experience by designing a user-friendly home page and adding supporting fields in bank account information.
 
@@ -71,6 +71,7 @@ This documentation provides an overview of the development process and the solut
     *   Ensures a smooth transition from the UAT environment to production, enabling seamless deployment and operation.
 
 <br/>
+
 ## **2. Assumptions, Constraints, Schedule and Design**
 
 
