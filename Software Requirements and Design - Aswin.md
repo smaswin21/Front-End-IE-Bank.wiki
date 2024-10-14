@@ -84,13 +84,13 @@ This documentation provides an overview of the development process and the solut
 
 - **Time and Budget Constraints**:
 
-   - **a. Project Deadline**: 
+   **a. Project Deadline**: 
 
    * Fixed delivery date: October 15th, 2023, 23:59.
 
    * Limited by the resource group assigned to developers.
 
-   - **b. Budget**: 
+   **b. Budget**: 
 
    * Operates within predefined limits (set by the instructor), considering resource allocation and licensing costs.
 
@@ -126,13 +126,17 @@ This documentation provides an overview of the development process and the solut
 
    - Uses GitHub Actions for continuous integration and deployment, aligning with GitHub’s recommended workflows.
 
-### **C.Schedule**
+### **C. Schedule:**
 
 - **Fixed Deadline**: 
-   - October 15th, 2023, 23:59.
 
-### Preferred Software Programming Languages:
+   * October 15th, 2023, 23:59.
+
+
+### **D. Preferred Software Programming Languages:**
+
 - **Frontend**: 
+
    - Vue.js.
 - **Backend**: 
    - Python with Flask.
