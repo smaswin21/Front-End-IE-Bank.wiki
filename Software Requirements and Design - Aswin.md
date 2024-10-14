@@ -2,8 +2,8 @@
 
 1. [Introduction](#1-introduction)
 2. [Assumptions, Constraints, Schedule and Design](#2-assumptions-constraints-schedule-and-design)
-   - a. [System](#a-system)
-   - b. [System Environments and Modes](#b-system-environments-and-modes)
+   - a. [Constraints](#a-constraints)
+   - b. [Standards Imposed on the Solution](#b-standards-imposed-on-the-solution)
    - c. [Schedule](#c-schedule)
    - d. [Preferred Software Programming Languages](#d-preferred-software-programming-languages)
    - e. [Required Development Tools](#e-required-development-tools)
