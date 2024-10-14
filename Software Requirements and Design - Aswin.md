@@ -319,7 +319,7 @@ The **Bank Account Management System** combines a **client-server model** with a
 The **Bank Account Management System** leverages a blend of traditional and modern architectural practices. By utilizing a **client-server model** combined with **microservices**, it achieves a modular, scalable, and user-focused platform. The integration 
 of **Flask**, **Vue.js**, **Azure Bicep**, and **PostgreSQL** ensures a seamless and efficient workflow from frontend interactions to backend processing and resource deployment.
 
-### **C. Release Strategy and Environments Design**
+### **C.Release Strategy and Environments Design**
 
 #### Release Strategy:
 
