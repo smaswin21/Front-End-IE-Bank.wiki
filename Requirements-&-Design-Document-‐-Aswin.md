@@ -23,17 +23,28 @@
 
 Welcome to the documentation of the bank account management system, a project with the IT development department at IE Bank Corp. This initiative was driven by the need to enhance our banking services and improve the user experience.
 
-### **Product Description**
+### **A. Product Description**
 
 - **Why the software is being developed?**
 
-    - The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. 
-    - Key concerns include missing features that hinder a smooth, user-friendly experience. 
-    - This development aims to address these gaps and ensure the system's scalability for future growth.
+    * The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. 
+    * Key concerns from business analysts include missing features that hinder a smooth, user-friendly experience. 
+    * This development aims to address these gaps and ensure the system's scalability for future growth.
 
+- **Key Features and Capabilities**
 
-Following the directive from our IT director, I developed a web application to include new features requested by our business analysts. These features included a homepage accessible from the root URL and the option for users to specify the country when creating a new bank account.
+    * Brief overview of features includes : 
+    - a. User Information 
+    - b. Create a new account. 
+    - c. Search for a user with their ID. 
+    - d. Update user information with their ID. 
+    - e. Delete a user with their ID. 
 
+    * User Info Required for the Upgrade: 
+    - Includes a homepage accessible from the root URL. 
+    - Option for users to specify the country when creating a new bank account.
+
+    * 
 In addition to these enhancements, I addressed technical debt by writing a Software Requirements Specification, implementing unit and functional tests for the backend API, adopting GitHub Flow for version control, and deploying the system to a User Acceptance Testing (UAT) environment.
 
 This documentation provides an overview of the development process and the solutions implemented to meet these goals. Thank you for exploring this journey into banking technology.
