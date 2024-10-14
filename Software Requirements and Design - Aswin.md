@@ -27,6 +27,7 @@ This documentation provides an overview of the development process and the solut
 
 <img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="600"/>
 
+<br/>
 ### **A. Product Description**
 
 - **Why the software is being developed?**
@@ -67,6 +68,11 @@ This documentation provides an overview of the development process and the solut
     *   Address technical debt by applying industry best practices, including comprehensive unit and functional testing.
 
     *   Ensures a smooth transition from the UAT environment to production, enabling seamless deployment and operation.
+
+<br/>
+## **2. Assumptions, Constraints, Schedule and Design**
+
+
 
 ### General System Description
 
