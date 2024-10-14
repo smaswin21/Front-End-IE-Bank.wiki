@@ -253,6 +253,59 @@ To ensure system scalability and responsiveness:
 
 ### **B. System Environments and Modes**
 
+#### High Level Architecture
+
+The **Bank Account Management System** combines a **client-server model** with a **microservices architecture**, providing flexibility, modularity, and scalability for the platform. Below is a detailed overview of the system’s architecture:
+
+#### Client-Server Model:
+
+- **Frontend**: 
+
+  - Developed using **Vue.js**, it handles user interactions and ensures a smooth, user-friendly interface.
+
+- **Backend**: 
+
+  - The server-side is powered by **Flask**, which manages business logic, processes HTTP requests, and interacts with the database.
+
+#### Microservices Approach:
+
+- The system is built with a **microservices architecture**, allowing for independent development, easy updates, and rapid adaptation to new banking requirements.
+
+- **Vue.js**, **Flask**, and **Azure Bicep** function as modular components that can scale independently.
+
+### System Architecture Design:
+
+- **Flask Application**:
+
+  - Utilizes the **Flask** framework to handle incoming HTTP requests and process backend logic.
+  
+  - Accesses the **PostgreSQL** database using **Flask-SQLAlchemy** for efficient data storage and retrieval.
+
+- **Resource Deployment**:
+
+  - Implements **Infrastructure as Code (IaC)** using **Azure Bicep** to manage the deployment of resources to the Azure cloud 
+  environment.
+  
+  - This approach ensures repeatable and efficient resource provisioning.
+
+- **Database**:
+
+  - The system uses **PostgreSQL** as the primary database, managed within the Azure environment.
+
+  - **Flask-SQLAlchemy** is used to interface with the database for structured data management.
+
+- **Testing**:
+
+  - **pytest** framework is employed for testing the application, ensuring that code functions as expected.
+
+  - **pytest-cov** is used to measure test coverage, providing insights into areas that require additional testing.
+
+
+The **Bank Account Management System** leverages a blend of traditional and modern architectural practices. By utilizing a **client-server model** combined with **microservices**, it achieves a modular, scalable, and user-focused platform. The integration 
+of **Flask**, **Vue.js**, **Azure Bicep**, and **PostgreSQL** ensures a seamless and efficient workflow from frontend interactions to backend processing and resource deployment.
+
+
+
 
 
 ## Software Requirements
