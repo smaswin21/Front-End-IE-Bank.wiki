@@ -300,6 +300,14 @@ The **Bank Account Management System** combines a **client-server model** with a
 
   - **pytest-cov** is used to measure test coverage, providing insights into areas that require additional testing.
 
+- **Communication Protocols RESTful API**:
+
+  * The Vue.js frontend interacts with the Flask backend via RESTful APIs to manage user interactions. 
+  
+  * Axios is utilized to simplify HTTP requests, enabling smooth communication between the frontend and backend. 
+  
+  * POSTMAN was employed to test connections for GET, POST, DELETE, and PUT requests
+
 
 The **Bank Account Management System** leverages a blend of traditional and modern architectural practices. By utilizing a **client-server model** combined with **microservices**, it achieves a modular, scalable, and user-focused platform. The integration 
 of **Flask**, **Vue.js**, **Azure Bicep**, and **PostgreSQL** ensures a seamless and efficient workflow from frontend interactions to backend processing and resource deployment.
