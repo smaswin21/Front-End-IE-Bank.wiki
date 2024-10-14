@@ -138,29 +138,45 @@ This documentation provides an overview of the development process and the solut
 - **Frontend**: 
 
    - Vue.js.
+
 - **Backend**: 
+
    - Python with Flask.
 
-### Required Development Tools:
+### **E. Required Development Tools:**
+
 - **Frontend Development**: 
+
    - Vue.js.
+
 - **Backend Development**: 
+
    - Python with Flask.
+
 - **CI/CD Workflows**: 
+
    - GitHub Actions.
 
-### Security Requirements:
+### **F. Security Requirements:**
+
 - **Compliance**: 
+
    - Follow Azure’s security protocols for secure data handling, access control, and encryption.
 
-### Potential Risks:
+### **G. Potential Risks:**
+
 - **Challenges**: 
+
    - Integration issues with Azure services.
+   
    - Possible budget overruns.
+   
    - Unforeseen issues with third-party libraries or services.
 
-### Policy and Regulation:
+### **H. Policy and Regulation:** 
+
 - **Compliance**: 
+
    - Adherence to data privacy, security policies, and other legal regulations.
 
 ### General System Description
