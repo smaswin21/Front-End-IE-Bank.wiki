@@ -84,13 +84,15 @@ This documentation provides an overview of the development process and the solut
 
 - **Time and Budget Constraints**:
 
-- **Project Deadline**: 
-   - Fixed delivery date: October 15th, 2023, 23:59.
-   - Limited by the resource group assigned to developers.
-- **Budget**: 
-   - Operates within predefined limits (set by the instructor), considering resource allocation and licensing costs.
+   - **Project Deadline**: 
+   * Fixed delivery date: October 15th, 2023, 23:59.
+   * Limited by the resource group assigned to developers.
 
-### Tech Stack Constraints:
+   - **Budget**: 
+   * Operates within predefined limits (set by the instructor), considering resource allocation and licensing costs.
+
+- **Tech Stack Constraints**:
+
 - **Backend**: 
    - Flask for the backend.
    - PostgreSQL for persistent data storage.
