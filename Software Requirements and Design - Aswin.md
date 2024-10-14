@@ -179,18 +179,9 @@ This documentation provides an overview of the development process and the solut
 
    - Adherence to data privacy, security policies, and other legal regulations.
 
-### General System Description
 
-### Key Features and Capabilities:
 
-Home Page Access: Users can access a homepage by navigating to the root URL of the website. This homepage includes a button that directs users to the Accounts page.
-Country Specification: When creating a new bank account, users can now specify the country associated with the account. This additional field ensures better localization and compliance with regional banking regulations.
-Technical Enhancements:
-Software Requirements Specification (SRS): Comprehensive documentation outlining system requirements.
-Testing: Implementation of unit and functional tests for backend API code to ensure reliability.
-Version Control: Adoption of GitHub Flow for streamlined version control and collaboration.
-Monitoring: Integration of Azure Application Insights for real-time monitoring and performance tracking.
-Deployment: Establishment of a User Acceptance Testing (UAT) environment to facilitate thorough testing before production release.
+## **3. General System Description**
 
 ### System Context
 
