@@ -1,8 +1,14 @@
-## **Introduction**
+# **Introduction**
 
-### **Purpose:**
+## **Purpose:**
 
 The Bank Account Management System is being developed to enhance IE Bank Corp's online banking services and improve the overall user experience. This initiative addresses the growing need for a more intuitive and feature-rich banking application.
+
+Following the directive from our IT director, I developed a web application to include new features requested by our business analysts. These features included a homepage accessible from the root URL and the option for users to specify the country when creating a new bank account.
+
+In addition to these enhancements, I addressed technical debt by writing a Software Requirements Specification, implementing unit and functional tests for the backend API, adopting GitHub Flow for version control, and deploying the system to a User Acceptance Testing (UAT) environment.
+
+This documentation provides an overview of the development process and the solutions implemented to meet these goals. Thank you for exploring this journey into banking technology.
 
 <img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="400"/>
 
