@@ -185,7 +185,6 @@ This documentation provides an overview of the development process and the solut
    - Adherence to data privacy, security policies, and other legal regulations.
 
 
-
 ## **3. General System Description**
 
 ### **A. System Context**
