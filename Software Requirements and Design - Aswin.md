@@ -1,7 +1,7 @@
 # **Table of Contents**
 
 1. [Introduction](#1-introduction)
-2. [Assumptions, Constraints, Schedule and Design](#2-constraints)
+2. [Assumptions, Constraints, Schedule and Design](#2-assumptions-constraints-schedule-and-design)
 3. [General System Description](#3-general-system-description)
    - a. [System](#a-system)
    - b. [System Architecture Design](#b-system-architecture-design)
@@ -73,8 +73,6 @@ This documentation provides an overview of the development process and the solut
 <br/>
 
 ## **2. Assumptions, Constraints, Schedule and Design**
-
-
 
 ### General System Description
 
