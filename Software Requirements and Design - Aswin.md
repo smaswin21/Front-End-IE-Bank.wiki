@@ -13,6 +13,7 @@
 3. [General System Description](#3-general-system-description)
    - a. [System Context](#a-system-context)
    - b. [System Environments and Modes](#b-system-environments-and-modes)
+   - c. [Release Strategy and Environments Design](#release-strategy-and-environments-design)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Non-functional Requirements](#6-non-functional-requirements)
@@ -318,8 +319,45 @@ The **Bank Account Management System** combines a **client-server model** with a
 The **Bank Account Management System** leverages a blend of traditional and modern architectural practices. By utilizing a **client-server model** combined with **microservices**, it achieves a modular, scalable, and user-focused platform. The integration 
 of **Flask**, **Vue.js**, **Azure Bicep**, and **PostgreSQL** ensures a seamless and efficient workflow from frontend interactions to backend processing and resource deployment.
 
+### **c. Release Strategy & Environments Design**
 
+#### Release Strategy:
 
+The application follows a **Continuous Integration/Continuous Deployment (CI/CD)** model, managed through **GitHub Actions**, ensuring seamless updates and deployment to the Azure cloud. The release process consists of three key phases:
+
+1. **Development Phase**:
+
+   - New features are developed, and new branches are created for individual work.
+
+   - Code is submitted via pull requests for further review and testing.
+
+2. **Code Review**:
+
+   - The code undergoes a review through a pull request.
+
+   - Automated tests are executed to ensure quality and functionality before approval.
+
+3. **Merge and Deploy**:
+
+   - Once tests pass and the code is approved, the updated branch is merged with the main branch and automatically deployed to Azure.
+
+#### Environments:
+
+1. **Local Environment**:
+
+   - Used for local feature development and testing before cloud deployment.
+
+2. **Development Environment**:
+
+   - Deployed to the cloud with resource limitations to simulate real-world conditions.
+
+   - Ideal for testing features in a more controlled cloud environment.
+
+3. **User Acceptance Testing (UAT) Environment**:
+
+   - Mirrors production-like scenarios for thorough testing without exposing the application to actual users.
+
+   - Utilizes more powerful Azure resources compared to the development environment, ensuring performance under realistic conditions.
 
 
 ## Software Requirements
