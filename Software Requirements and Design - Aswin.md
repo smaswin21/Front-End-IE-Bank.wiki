@@ -74,7 +74,7 @@ This documentation provides an overview of the development process and the solut
 
 ## **2. Assumptions, Constraints, Schedule and Design**
 
-### **A.Constraints**
+### **A. Constraints**
 
 - **Azure Resource Deployment**: 
 
@@ -84,28 +84,41 @@ This documentation provides an overview of the development process and the solut
 
 - **Time and Budget Constraints**:
 
-   - **Project Deadline**: 
+   - **a. Project Deadline**: 
+
    * Fixed delivery date: October 15th, 2023, 23:59.
+
    * Limited by the resource group assigned to developers.
 
-   - **Budget**: 
+   - **b. Budget**: 
+
    * Operates within predefined limits (set by the instructor), considering resource allocation and licensing costs.
 
 - **Tech Stack Constraints**:
 
-- **Backend**: 
-   - Flask for the backend.
-   - PostgreSQL for persistent data storage.
-- **Frontend**: 
-   - Vue.js for building webpages and managing user interactions.
-- **Infrastructure**: 
-   - Azure Bicep for managing resource deployment on the Azure cloud platform.
-   - GitHub for version control and hosting code.
-   - GitHub Actions for automating resource deployment.
+    - **a. Backend**: 
+    
+    * Flask for the backend.
+    * PostgreSQL for persistent data storage.
+
+    - **b. Frontend**: 
+
+   * Vue.js for building webpages and managing user interactions.
+   
+    - **c. Infrastructure**:
+
+   * Azure Bicep for managing resource deployment on the Azure cloud platform.
+
+   * GitHub for version control and hosting code.
+   
+   * GitHub Actions for automating resource deployment.
+
 - **Learning Curve**: 
+
    - Adoption of a new tech stack, including Flask, PostgreSQL, Vue.js, Azure Bicep, and GitHub, introduced a learning curve but enhanced knowledge and skills.
 
-### Standards Imposed on the Solution:
+### **B.Standards Imposed on the Solution:**
+
 - **Deployment**: 
    - Must be deployed on the Microsoft Azure cloud platform, following Azure's best practices for cloud-native applications.
    - Uses GitHub Actions for continuous integration and deployment, aligning with GitHub’s recommended workflows.
