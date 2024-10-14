@@ -13,7 +13,7 @@
 3. [General System Description](#3-general-system-description)
    - a. [System Context](#a-system-context)
    - b. [System Environments and Modes](#b-system-environments-and-modes)
-   - c. [Release Strategy and Environments Design](#release-strategy-and-environments-design)
+   - c. [Release Strategy and Environments Design](#c-release-strategy-and-environments-design)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Non-functional Requirements](#6-non-functional-requirements)
