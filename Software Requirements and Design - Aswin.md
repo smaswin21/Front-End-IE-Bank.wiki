@@ -183,10 +183,75 @@ This documentation provides an overview of the development process and the solut
 
 ## **3. General System Description**
 
-### System Context
+### **A. System Context**
 
-<!-- TODO: Describe the context where this software product will run. Does it require other software? Expected number of users? Any other context relevant for the document
- -->
+The **IE Bank System** project enhances an existing banking software as part of a larger system that integrates various technologies and services provided by **Microsoft Azure**. The project is not self-contained but operates within this larger ecosystem.
+
+#### Front End:
+
+- Developed using **Vue.js**.
+
+- Responsible for presenting information and facilitating user interactions within the banking application.
+
+#### Back End:
+
+- Built with **Python's Flask framework**.
+
+- Handles server-side logic, processes data, and interacts with the database.
+
+#### Azure Platform:
+
+- The project is hosted on **Microsoft Azure**, which provides cloud computing services for deploying, managing, and scaling the application.
+
+- Azure is also used to deploy essential resources and integrate various services.
+
+#### Database:
+
+- **PostgreSQL** is used for structured data storage within the **Azure environment**, ensuring reliable data management and retrieval.
+
+#### GitHub:
+
+- The project utilizes **GitHub** for version control, issue tracking, and collaboration.
+
+- **GitHub Actions** automates deployment processes and CI/CD workflows.
+
+#### Integration:
+
+- These components—**Vue.js**, **Flask**, **Azure**, **PostgreSQL**, and **GitHub**—work together to form a comprehensive banking system that ensures seamless operation, data management, and user interaction.
+
+### User Roles
+
+The system stakeholders include:
+
+- **End-users**: Create and manage their accounts.
+
+- **Bank administrators**: Responsible for viewing and overseeing accounts.
+
+- **IT Director**: Oversees system operations and technical management.
+
+Currently, the system lacks advanced user permissions (such as login features), but future iterations plan to implement these capabilities for enhanced user control and security.
+
+### Security Measures
+
+Security is a paramount concern, particularly when handling sensitive data like user passwords. To safeguard this information:
+
+- **GitHub secrets and variables** have been implemented to protect sensitive details and ensure confidentiality.
+
+- This approach enhances data security and privacy, ensuring that sensitive information remains protected.
+
+### Scalability
+
+To ensure system scalability and responsiveness:
+
+- Monitoring has been established for the **development** and **UAT (User Acceptance Testing)** environments to assess web application performance.
+
+- Future improvements include:
+
+   - **Content and query optimization**.
+
+   - **Caching**, **load balancing**, and **database indexing** for enhanced performance and scalability.
+
+
 
 ### Assumptions
 
