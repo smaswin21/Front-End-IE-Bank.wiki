@@ -96,16 +96,17 @@ This documentation provides an overview of the development process and the solut
 
 - **Tech Stack Constraints**:
 
-    - **a. Backend**: 
+    **a. Backend**: 
     
     * Flask for the backend.
+
     * PostgreSQL for persistent data storage.
 
-    - **b. Frontend**: 
+    **b. Frontend**: 
 
    * Vue.js for building webpages and managing user interactions.
    
-    - **c. Infrastructure**:
+    **c. Infrastructure**:
 
    * Azure Bicep for managing resource deployment on the Azure cloud platform.
 
@@ -117,13 +118,15 @@ This documentation provides an overview of the development process and the solut
 
    - Adoption of a new tech stack, including Flask, PostgreSQL, Vue.js, Azure Bicep, and GitHub, introduced a learning curve but enhanced knowledge and skills.
 
-### **B.Standards Imposed on the Solution:**
+### **B. Standards Imposed on the Solution:**
 
 - **Deployment**: 
+
    - Must be deployed on the Microsoft Azure cloud platform, following Azure's best practices for cloud-native applications.
+
    - Uses GitHub Actions for continuous integration and deployment, aligning with GitHub’s recommended workflows.
 
-### **B.Schedule**
+### **C.Schedule**
 
 - **Fixed Deadline**: 
    - October 15th, 2023, 23:59.
