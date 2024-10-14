@@ -1,7 +1,7 @@
 # **Table of Contents**
 
 1. [Introduction](#1-introduction)
-2. [Constraints](#2-constraints)
+2. [Assumptions, Constraints, Schedule and Design](#2-constraints)
 3. [General System Description](#3-general-system-description)
    - a. [System](#a-system)
    - b. [System Architecture Design](#b-system-architecture-design)
@@ -17,13 +17,18 @@
 8. [Software Quality Assurance (SQA) Requirements](#8-software-quality-assurance-sqa-requirements)
    - a. [Test Plan](#a-test-plan)
 
----
+-----
 
 ## **1. Introduction**
 
+    - The development of the software was due to enhance IE Bank Corp's account management system. The current version lacks a few key features needed for a smoother, user-friendly banking experience. This development project is all about filling those gaps and ensuring the system can grow in the future.
+
 ### **Product Description**
 
-The Bank Account Management System is being developed to enhance IE Bank Corp's online banking services and improve the overall user experience. This initiative addresses the growing need for a more intuitive and feature-rich banking application.
+- **Why the software is being developed?**
+
+- The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. Key concerns include missing features that hinder a smooth, user-friendly experience. This development aims to address these gaps and ensure the system's scalability for future growth.
+
 
 Following the directive from our IT director, I developed a web application to include new features requested by our business analysts. These features included a homepage accessible from the root URL and the option for users to specify the country when creating a new bank account.
 
@@ -31,7 +36,7 @@ In addition to these enhancements, I addressed technical debt by writing a Softw
 
 This documentation provides an overview of the development process and the solutions implemented to meet these goals. Thank you for exploring this journey into banking technology.
 
-<img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="400"/>
+<img src="https://drive.google.com/uc?export=view&id=1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN" alt="IE Bank Corp Frontend" width="600"/>
 
 ### General System Description
 
