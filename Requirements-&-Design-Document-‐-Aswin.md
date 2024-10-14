@@ -1,6 +1,6 @@
-## Introduction
+## **Introduction**
 
-### Purpose:
+### **Purpose:**
 
 The Bank Account Management System is being developed to enhance IE Bank Corp's online banking services and improve the overall user experience. This initiative addresses the growing need for a more intuitive and feature-rich banking application.
 
