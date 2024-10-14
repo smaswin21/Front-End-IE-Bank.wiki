@@ -27,7 +27,7 @@
 
 - **Why the software is being developed?**
 
-- The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. Key concerns include missing features that hinder a smooth, user-friendly experience. This development aims to address these gaps and ensure the system's scalability for future growth.
+    - The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. Key concerns include missing features that hinder a smooth, user-friendly experience. This development aims to address these gaps and ensure the system's scalability for future growth.
 
 
 Following the directive from our IT director, I developed a web application to include new features requested by our business analysts. These features included a homepage accessible from the root URL and the option for users to specify the country when creating a new bank account.
