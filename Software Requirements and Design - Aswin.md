@@ -279,7 +279,7 @@ The **Bank Account Management System** combines a **client-server model** with a
 
 - **Vue.js**, **Flask**, and **Azure Bicep** function as modular components that can scale independently.
 
-### System Architecture Design:
+#### System Architecture Design:
 
 - **Flask Application**:
 
