@@ -4,6 +4,8 @@
 
 The Bank Account Management System is being developed to enhance IE Bank Corp's online banking services and improve the overall user experience. This initiative addresses the growing need for a more intuitive and feature-rich banking application.
 
+![IE Bank Corp Frontend](https://drive.google.com/file/d/1w4AGpPzR_fyCddCmAmI5mkbctbKW_7AN/view?usp=sharing)
+
 ### General System Description
 
 ### Key Features and Capabilities:
