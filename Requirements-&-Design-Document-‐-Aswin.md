@@ -17,17 +17,19 @@
 8. [Software Quality Assurance (SQA) Requirements](#8-software-quality-assurance-sqa-requirements)
    - a. [Test Plan](#a-test-plan)
 
------
+---
 
 ## **1. Introduction**
 
-    - The development of the software was due to enhance IE Bank Corp's account management system. The current version lacks a few key features needed for a smoother, user-friendly banking experience. This development project is all about filling those gaps and ensuring the system can grow in the future.
+Welcome to the documentation of the bank account management system, a project with the IT development department at IE Bank Corp. This initiative was driven by the need to enhance our banking services and improve the user experience.
 
 ### **Product Description**
 
 - **Why the software is being developed?**
 
-    - The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. Key concerns include missing features that hinder a smooth, user-friendly experience. This development aims to address these gaps and ensure the system's scalability for future growth.
+    - The project focuses on enhancing IE Bank Corp's account management system, which currently has a weak architectural design. 
+    - Key concerns include missing features that hinder a smooth, user-friendly experience. 
+    - This development aims to address these gaps and ensure the system's scalability for future growth.
 
 
 Following the directive from our IT director, I developed a web application to include new features requested by our business analysts. These features included a homepage accessible from the root URL and the option for users to specify the country when creating a new bank account.
