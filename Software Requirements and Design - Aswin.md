@@ -760,7 +760,25 @@ System maintenance ensures the system remains performant and functional with min
 
 ![Account Screenshot](./images/account.png)
 
+### **C. Adding a New Account**
 
+#### Description:
+Users can add a new account using a simple and intuitive process. The action takes place on the accounts page, where users interact with the "Add Account" component.
+
+#### Steps:
+
+1. **Initiate Action**: The user clicks the "Add Account" button on the accounts page.
+2. **Form Display**: A form appears, prompting the user to input the required account details.
+3. **Submit Request**: Once the form is completed, the frontend sends an API request to the backend to create the new account.
+4. **Backend Processing**: The backend processes the request and, upon success, generates a confirmation code.
+5. **Update UI**: The frontend fetches an updated list of all user accounts and displays it to the user.
+
+#### Post_condition:
+The new account is successfully created and displayed in the user's account list.
+
+![Homepage Screenshot](./images/Page2.png)
+
+![Homepage Screenshot](./images/submit.png)
 
 ### Entity relationship diagram
 
