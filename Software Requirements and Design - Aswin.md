@@ -754,24 +754,11 @@ System maintenance ensures the system remains performant and functional with min
 ### Notes
 - The system ensures that the user is always returned to the homepage, regardless of their choice.
 
-![1. Accessing HomePage](https://drive.google.com/uc?id=1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR)
+![Homepage Screenshot](./images/Page1.png)
 
-<!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
-| Use Case Name | Register User |
-| --- | --- |
-| Summary | In order to get personalized or restricted information, place orders or do other specialized transactions a new user must register a username and password.
-| Basic Flow |  <ol><li> The use case start when a user indicates that he wants to register.</li><li>The system requests a username and password.</li><li>The user enters a username and password.</li><li>The system checks that the username does not duplicate any existing registered usernames.</li><li>The system requests a name (*), street, city, state, zipcode(*), phone and email address. Items marked by (*) are required.</li><li>The user enters the information.</li><li>The system determines the user's location and access level and stores all user information.</li><li>The system executes use case Register Preferences.</li><li>The system starts a login session and displays a welcome message based on the user's preferences.</li></ol>
-| Alternative Flows | <ul><li>Step 4: If the username duplicates an existing username the system displays a message and the use case goes back to step 2.</li><li>Step 5: If the user does not enter a required field, a message is displayed and the use case repeats step 4.
-| Extension Points | Register Preferences
-| Preconditions | none |
-| Postconditions | The user can now obtain data and perform functions according to his registered access level.
-| Business Rules | <ul><li>A registered user's location is the SBE location nearest his zip code.</li><li>Access levels are</li><ul><li>0: A user can access only data classification 0</li><li>1: The user can access data classification <= 1</li><li>2: The user can access data classification <= 2</li></ul></li></ul><br/>The default access level is 0
 
-Reference links:
-- Visual paradigm: https://online.visual-paradigm.com/app/diagrams/
-
--->
+### **A. Accessing the Homepage**
 
 ### Entity relationship diagram
 
