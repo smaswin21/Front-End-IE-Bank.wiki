@@ -758,13 +758,9 @@ System maintenance ensures the system remains performant and functional with min
 
 ### **B. Accessing the Account**
 
-![Account Screenshot](./images/Page2.png)
+![Account Screenshot](./images/account.png)
 
 
-
-
-
-### **A. Accessing the Homepage**
 
 ### Entity relationship diagram
 
