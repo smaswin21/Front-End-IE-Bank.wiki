@@ -756,10 +756,6 @@ System maintenance ensures the system remains performant and functional with min
 
 ![1. Accessing HomePage](https://drive.google.com/file/d/1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR/view?usp=drive_link)
 
-
-
-
-
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
 | Use Case Name | Register User |
