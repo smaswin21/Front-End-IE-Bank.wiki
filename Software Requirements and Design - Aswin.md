@@ -780,6 +780,55 @@ The new account is successfully created and displayed in the user's account list
 
 ![Homepage Screenshot](./images/submit.png)
 
+### **D. Edit Account Name**
+
+#### Description:
+Users can easily modify the name of an existing account through a simple process.
+
+#### Steps:
+1. **Initiate Action**: The user selects the "Edit" button for the account they wish to update.
+2. **Form Display**: A form appears, prompting the user to input the new account name.
+3. **Validation**: The system validates the provided name to ensure it meets the required criteria.
+4. **Submit Request**: Once validated, the frontend sends an API request to the backend to update the account name.
+5. **Backend Processing**: The backend processes the request and updates the account name in the system.
+
+#### Postcondition:
+The account's name is successfully updated and reflected in the system.
+
+![Homepage Screenshot](./images/Page3.png)
+
+* Editing Name to Aswin
+
+![Homepage Screenshot](./images/create.png)
+
+
+* After editing ->
+
+![Homepage Screenshot](./images/submit_2.png)
+
+### Use Case: Delete Account
+
+#### Description:
+Users can delete an existing account through a straightforward process.
+
+#### Steps:
+1. **Initiate Action**: The user clicks the "Delete" button associated with the account they wish to remove.
+2. **Account Deletion**: The frontend removes the account from the table and sends a delete request to the backend.
+3. **Backend Processing**: The backend processes the request and deletes the account via its API.
+
+#### Post_condition:
+The account is successfully deleted and no longer appears in the user's account list.
+
+* Before Deleting ->
+
+![Homepage Screenshot](./images/submit_2.png)
+
+* After deleting ->
+
+![Homepage Screenshot](./images/submit_2.png)
+
+
+
 ### Entity relationship diagram
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
