@@ -596,6 +596,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 
 
+
 ## **7. Non-functional Requirements**
 
 
