@@ -754,10 +754,7 @@ System maintenance ensures the system remains performant and functional with min
 ### Notes
 - The system ensures that the user is always returned to the homepage, regardless of their choice.
 
-<img src="https://drive.google.com/file/d/1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR/view?usp=sharing" alt="IE Bank Corp Frontend" width="600"/>
-
-<br/>
-
+![1. Accessing HomePage](https://drive.google.com/file/d/1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR/view?usp=drive_link)
 
 
 
