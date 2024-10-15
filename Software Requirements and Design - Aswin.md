@@ -754,7 +754,7 @@ System maintenance ensures the system remains performant and functional with min
 ### Notes
 - The system ensures that the user is always returned to the homepage, regardless of their choice.
 
-![1. Accessing HomePage](https://drive.google.com/file/d/1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR/view?usp=drive_link)
+![1. Accessing HomePage](https://drive.google.com/uc?id=1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR)
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
