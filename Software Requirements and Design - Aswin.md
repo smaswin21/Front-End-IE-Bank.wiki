@@ -26,7 +26,7 @@
    - a. [Use Case and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Class Model](#b-class-model)
    - c. [Database Modelling](#c-database-modelling)
-8. [Software Quality Assurance (SQA) Requirements](#8-software-quality-assurance-sqa-requirements)
+9. [Software Quality Assurance (SQA) Requirements](#9-software-quality-assurance-sqa-requirements)
    - a. [Test Plan](#a-test-plan)
 
 ---
