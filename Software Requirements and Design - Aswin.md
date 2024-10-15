@@ -286,11 +286,9 @@ The **Bank Account Management System** combines a **client-server model** with a
 
 #### System Architecture Design:
 
-<img src="https://drive.google.com/file/d/1zgYPkRU8MCISInS4W2T15vHFW33zC2NM/view?usp=drive_link" alt="IE Bank Corp System Architecture Design" width="600"/>
+![IE Bank Corp System Architecture Design](https://drive.google.com/uc?id=1zgYPkRU8MCISInS4W2T15vHFW33zC2NM)
 
 <br/>
-
-
 
 - **Flask Application**:
 
