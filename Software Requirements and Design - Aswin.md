@@ -16,7 +16,7 @@
    - c. [Release Strategy and Environments Design](#c-release-strategy-and-environments-design)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
-6. [Data Management][#6-data-management]
+6. [Data Management](#6-data-management)
 7. [Non-functional Requirements](#6-non-functional-requirements)
    - a. [Security, Availability, Reliability, Recoverability, and Business Continuity](#a-security-availability-reliability-recoverability-and-business-continuity)
    - b. [Maintenance and Support](#b-maintenance-and-support)
