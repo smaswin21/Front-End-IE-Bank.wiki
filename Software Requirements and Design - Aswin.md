@@ -363,146 +363,184 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ## **4. Functional Requirements**
 
-#### 1. Create User Account:
-- **Engineering algorithms and business rules**: Insert a new account record into the database.
-- **Sources of inputs**: Manual user input (name, currency, country).
-- **Validation**: Ensure all required fields are filled, currency is ISO-compliant, and no duplicate accounts exist.
-- **Processing**: Validate inputs, generate a unique account number, and store the data.
-- **Outputs**: Confirmation of successful account creation or error message on failure.
 
-#### 2. View All Accounts:
-- **Engineering algorithms and business rules**: Retrieve and display all existing active accounts.
-- **Sources of inputs**: Data fetched from the backend database.
-- **Validation**: Only active accounts are displayed; deleted or deactivated accounts are excluded.
-- **Processing**: Query the database and handle errors if the database is unreachable.
-- **Outputs**: Display account information (name, number, balance, currency, status).
+#### 1. **Create User Account**
+- **Business Function**: Insert a new user account into the system.
+- **Sources of Inputs**: Manual user input (name, currency, country).
+- **Validation**: Ensure all fields are filled, currency is ISO-compliant, no duplicate accounts.
+- **Processing**: Validate inputs, generate unique account number, store in database.
+- **Outputs**: Confirmation of account creation or error message.
 
-#### 3. Delete Account:
-- **Engineering algorithms and business rules**: Delete a selected account from both frontend and backend.
-- **Sources of inputs**: User selects account from the frontend.
-- **Validation**: Ensure the account exists and has no dependencies (e.g., balances).
-- **Processing**: Confirm deletion, remove from the database, and handle failed attempts.
-- **Outputs**: Confirmation of successful deletion or error message on failure.
+---
 
-#### 4. Update User Information:
-- **Engineering algorithms and business rules**: Update account information such as name or country.
-- **Sources of inputs**: User-provided information (name, country).
-- **Validation**: Ensure valid entries (e.g., valid country code) and ensure the account exists.
-- **Processing**: Update the database and handle validation or connectivity errors.
-- **Outputs**: Confirmation of successful update or error message.
+#### 2. **View All Accounts**
+- **Business Function**: Display all active accounts in the system.
+- **Sources of Inputs**: Data from the backend database.
+- **Validation**: Exclude deactivated or deleted accounts.
+- **Processing**: Execute database query, handle errors if database is unreachable.
+- **Outputs**: List of accounts (name, number, balance, currency, status).
 
-#### 5. Retrieve Account by ID:
-- **Engineering algorithms and business rules**: Fetch specific account details by account ID.
-- **Sources of inputs**: User inputs the account ID.
-- **Validation**: Ensure the account exists and is active.
-- **Processing**: Query the backend and handle errors if the ID is invalid.
-- **Outputs**: Display account details or error message if account does not exist.
+---
 
-#### 6. View Transaction History:
-- **Engineering algorithms and business rules**: Retrieve and display transaction history for an account.
-- **Sources of inputs**: Manually selected account ID.
-- **Validation**: Ensure only transactions from the selected account are displayed.
+#### 3. **Delete Account**
+- **Business Function**: Remove a selected user account from the system.
+- **Sources of Inputs**: User selection from frontend.
+- **Validation**: Ensure the account exists and has no dependencies.
+- **Processing**: Confirm deletion, remove from database, handle failed attempts.
+- **Outputs**: Deletion confirmation or error message.
+
+---
+
+#### 4. **Update User Information**
+- **Business Function**: Update specific user details like name or country.
+- **Sources of Inputs**: User-provided information.
+- **Validation**: Ensure valid entries, ensure account exists.
+- **Processing**: Update database, handle connectivity or validation errors.
+- **Outputs**: Confirmation of update or error message.
+
+---
+
+#### 5. **Retrieve Account by ID**
+- **Business Function**: Fetch specific account details using the account ID.
+- **Sources of Inputs**: Manually input account ID.
+- **Validation**: Ensure the account is valid and active.
+- **Processing**: Query backend database, handle invalid IDs.
+- **Outputs**: Display account details or error message.
+
+---
+
+#### 6. **View Transaction History**
+- **Business Function**: Display a list of transactions for a specific account.
+- **Sources of Inputs**: Selected account ID.
+- **Validation**: Ensure valid account selection.
 - **Processing**: Fetch transactions from the database.
-- **Outputs**: Display transaction history on the frontend.
+- **Outputs**: Display transaction history.
 
-#### 7. Search for Accounts:
-- **Engineering algorithms and business rules**: Search accounts by name, ID, or other criteria like country or currency.
-- **Sources of inputs**: User-provided search query.
-- **Validation**: Ensure valid search terms corresponding to existing account data.
-- **Processing**: Execute search query and handle errors if no accounts match.
-- **Outputs**: Display search results or no accounts found message.
+---
 
-#### 8. Make Transfers:
-- **Engineering algorithms and business rules**: Transfer funds between two accounts.
-- **Sources of inputs**: User-provided account details (sender, receiver) and amount.
-- **Validation**: Ensure both accounts are valid and active, and the sender has sufficient balance.
-- **Processing**: Deduct amount from sender and credit receiver.
-- **Outputs**: Confirmation of successful transfer or error message.
+#### 7. **Search for Accounts**
+- **Business Function**: Search accounts by criteria such as name, ID, country, or currency.
+- **Sources of Inputs**: User input search query.
+- **Validation**: Ensure search terms are valid and correspond to existing accounts.
+- **Processing**: Execute search query, handle errors for no matches.
+- **Outputs**: Display search results or 'no matches found' message.
 
-#### 9. Generate Financial Reports:
-- **Engineering algorithms and business rules**: Generate reports based on account data.
-- **Sources of inputs**: User-selected criteria (date range, accounts).
-- **Validation**: Ensure valid criteria and existing accounts.
-- **Processing**: Fetch data and format report.
-- **Outputs**: Provide downloadable reports in PDF or CSV format.
+---
 
-#### 10. Account Balance Inquiry:
-- **Engineering algorithms and business rules**: Retrieve the balance for a specific account.
-- **Sources of inputs**: User-selected account.
-- **Validation**: Ensure the account is active.
-- **Processing**: Query the database for current balance.
+#### 8. **Make Transfers**
+- **Business Function**: Transfer funds between two accounts.
+- **Sources of Inputs**: User-selected account details (sender, receiver) and amount.
+- **Validation**: Ensure valid accounts, sufficient balance in sender's account.
+- **Processing**: Deduct from sender, credit to receiver, handle errors if transfer fails.
+- **Outputs**: Confirmation or error message for transfer.
+
+---
+
+#### 9. **Generate Financial Reports**
+- **Business Function**: Generate financial reports for accounts.
+- **Sources of Inputs**: User-provided report criteria (date range, accounts).
+- **Validation**: Ensure valid input criteria and accounts exist.
+- **Processing**: Query database for data, format report.
+- **Outputs**: Downloadable PDF or CSV reports.
+
+---
+
+#### 10. **Account Balance Inquiry**
+- **Business Function**: Retrieve the current balance of a specific account.
+- **Sources of Inputs**: User-selected account.
+- **Validation**: Ensure valid and active account.
+- **Processing**: Query database for balance.
 - **Outputs**: Display account balance.
 
-#### 11. Add Country for Account:
-- **Engineering algorithms and business rules**: Add a country field for an account during creation.
-- **Sources of inputs**: User-provided country (ISO 3166 format).
-- **Validation**: Ensure the country is valid.
-- **Processing**: Update the account with the country information.
+---
+
+#### 11. **Add Country for Account**
+- **Business Function**: Add a country field during account creation.
+- **Sources of Inputs**: Manually entered country code (ISO 3166).
+- **Validation**: Ensure valid country code.
+- **Processing**: Update account details.
 - **Outputs**: Success or error message.
 
-#### 12. Add Currency for Account:
-- **Engineering algorithms and business rules**: Add a currency field for an account during creation.
-- **Sources of inputs**: User-provided currency (ISO 4217 format).
-- **Validation**: Ensure the currency is valid.
-- **Processing**: Update the account with the currency information.
+---
+
+#### 12. **Add Currency for Account**
+- **Business Function**: Add a currency field during account creation.
+- **Sources of Inputs**: Manually entered currency code (ISO 4217).
+- **Validation**: Ensure valid currency code.
+- **Processing**: Update account details.
 - **Outputs**: Success or error message.
 
-#### 13. Add Name for Account:
-- **Engineering algorithms and business rules**: Add a name field for an account during creation.
-- **Sources of inputs**: User-provided name.
+---
+
+#### 13. **Add Name for Account**
+- **Business Function**: Add a name field during account creation.
+- **Sources of Inputs**: User-provided name.
 - **Validation**: Ensure the name is valid and not empty.
 - **Processing**: Insert the name for the account.
 - **Outputs**: Confirmation of success or error message.
 
-#### 14. Check Account Status:
-- **Engineering algorithms and business rules**: Check if an account is active or inactive.
-- **Sources of inputs**: User inputs account ID.
+---
+
+#### 14. **Check Account Status**
+- **Business Function**: Check if an account is active or inactive.
+- **Sources of Inputs**: User inputs account ID.
 - **Validation**: Ensure the account exists.
 - **Processing**: Query the account status from the database.
 - **Outputs**: Display account status.
 
-#### 15. Make Deposits:
-- **Engineering algorithms and business rules**: Deposit funds into an account.
-- **Sources of inputs**: User-provided account ID and deposit amount.
+---
+
+#### 15. **Make Deposits**
+- **Business Function**: Deposit funds into an account.
+- **Sources of Inputs**: User-provided account ID and deposit amount.
 - **Validation**: Ensure the deposit amount is positive and the account is valid.
 - **Processing**: Add the amount to the account balance.
 - **Outputs**: Confirmation of a successful deposit.
 
-#### 16. Withdraw Funds:
-- **Engineering algorithms and business rules**: Withdraw funds from an account.
-- **Sources of inputs**: User-provided account ID and withdrawal amount.
+---
+
+#### 16. **Withdraw Funds**
+- **Business Function**: Withdraw funds from an account.
+- **Sources of Inputs**: User-provided account ID and withdrawal amount.
 - **Validation**: Ensure sufficient balance and valid account.
 - **Processing**: Deduct the amount from the account balance.
 - **Outputs**: Confirmation of successful withdrawal.
 
-#### 17. Error Handling for Invalid Operations:
-- **Engineering algorithms and business rules**: Display error messages for failed operations.
-- **Sources of inputs**: User actions triggering invalid operations (e.g., incorrect data).
+---
+
+#### 17. **Error Handling for Invalid Operations**
+- **Business Function**: Display error messages for failed operations.
+- **Sources of Inputs**: User actions triggering invalid operations (e.g., incorrect data).
 - **Validation**: Identify the type of invalid input.
 - **Processing**: Trigger error handling routines.
 - **Outputs**: Display error message.
 
-#### 18. Session Timeout:
-- **Engineering algorithms and business rules**: Automatically log users out after inactivity.
-- **Sources of inputs**: User session data.
+---
+
+#### 18. **Session Timeout**
+- **Business Function**: Automatically log users out after inactivity.
+- **Sources of Inputs**: User session data.
 - **Validation**: Set a 15-minute timeout period.
 - **Processing**: Monitor activity and log users out after inactivity.
 - **Outputs**: Redirect to the login page.
 
-#### 19. Sort and Filter Accounts:
-- **Engineering algorithms and business rules**: Sort and filter accounts by balance, currency, or status.
-- **Sources of inputs**: User-selected sorting criteria.
+---
+
+#### 19. **Sort and Filter Accounts**
+- **Business Function**: Sort and filter accounts by balance, currency, or status.
+- **Sources of Inputs**: User-selected sorting criteria.
 - **Validation**: Ensure valid sorting criteria.
 - **Processing**: Query the database and return sorted accounts.
 - **Outputs**: Display sorted accounts.
 
-#### 20. Check Currency Support:
-- **Engineering algorithms and business rules**: Verify which currencies are supported.
-- **Sources of inputs**: User selects from a list of available currencies.
+---
+
+#### 20. **Check Currency Support**
+- **Business Function**: Verify which currencies are supported.
+- **Sources of Inputs**: User selects from a list of available currencies.
 - **Validation**: Only supported currencies should be displayed.
 - **Processing**: Query configuration file for supported currencies.
 - **Outputs**: Display supported currencies.
-
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
 - Describe engineering algorithms and business rules to be used in general terms  
