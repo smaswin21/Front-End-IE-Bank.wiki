@@ -825,7 +825,7 @@ The account is successfully deleted and no longer appears in the user's account 
 
 * After deleting ->
 
-![Homepage Screenshot](./images/submit_2.png)
+![Homepage Screenshot](./images/after_delete.png)
 
 
 
