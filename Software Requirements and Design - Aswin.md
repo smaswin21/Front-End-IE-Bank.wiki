@@ -364,7 +364,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 ## **4. Functional Requirements**
 
 
-#### 1. **Create User Account**
+#### 1. **User Account Creation**
 - **Business Function**: Insert a new user account into the system.
 - **Sources of Inputs**: Manual user input (name, currency, country).
 - **Validation**: Ensure all fields are filled, currency is ISO-compliant, no duplicate accounts.
@@ -373,7 +373,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 2. **View All Accounts**
+#### 2. **Account Viewing**
 - **Business Function**: Display all active accounts in the system.
 - **Sources of Inputs**: Data from the backend database.
 - **Validation**: Exclude deactivated or deleted accounts.
@@ -382,7 +382,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 3. **Delete Account**
+#### 3. **Account Deletion**
 - **Business Function**: Remove a selected user account from the system.
 - **Sources of Inputs**: User selection from frontend.
 - **Validation**: Ensure the account exists and has no dependencies.
@@ -391,7 +391,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 4. **Update User Information**
+#### 4. **User Information Update**
 - **Business Function**: Update specific user details like name or country.
 - **Sources of Inputs**: User-provided information.
 - **Validation**: Ensure valid entries, ensure account exists.
@@ -400,7 +400,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 5. **Retrieve Account by ID**
+#### 5. **Account Retrieval by ID**
 - **Business Function**: Fetch specific account details using the account ID.
 - **Sources of Inputs**: Manually input account ID.
 - **Validation**: Ensure the account is valid and active.
@@ -409,7 +409,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 6. **View Transaction History**
+#### 6. **Transaction History Viewing**
 - **Business Function**: Display a list of transactions for a specific account.
 - **Sources of Inputs**: Selected account ID.
 - **Validation**: Ensure valid account selection.
@@ -418,7 +418,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 7. **Search for Accounts**
+#### 7. **Account Search**
 - **Business Function**: Search accounts by criteria such as name, ID, country, or currency.
 - **Sources of Inputs**: User input search query.
 - **Validation**: Ensure search terms are valid and correspond to existing accounts.
@@ -427,7 +427,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 8. **Make Transfers**
+#### 8. **Fund Transfers**
 - **Business Function**: Transfer funds between two accounts.
 - **Sources of Inputs**: User-selected account details (sender, receiver) and amount.
 - **Validation**: Ensure valid accounts, sufficient balance in sender's account.
@@ -436,7 +436,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 9. **Generate Financial Reports**
+#### 9. **Financial Report Generation**
 - **Business Function**: Generate financial reports for accounts.
 - **Sources of Inputs**: User-provided report criteria (date range, accounts).
 - **Validation**: Ensure valid input criteria and accounts exist.
@@ -445,7 +445,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 10. **Account Balance Inquiry**
+#### 10. **Balance Inquiry**
 - **Business Function**: Retrieve the current balance of a specific account.
 - **Sources of Inputs**: User-selected account.
 - **Validation**: Ensure valid and active account.
@@ -454,7 +454,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 11. **Add Country for Account**
+#### 11. **Country Addition for Account**
 - **Business Function**: Add a country field during account creation.
 - **Sources of Inputs**: Manually entered country code (ISO 3166).
 - **Validation**: Ensure valid country code.
@@ -463,7 +463,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 12. **Add Currency for Account**
+#### 12. **Currency Addition for Account**
 - **Business Function**: Add a currency field during account creation.
 - **Sources of Inputs**: Manually entered currency code (ISO 4217).
 - **Validation**: Ensure valid currency code.
@@ -472,7 +472,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 13. **Add Name for Account**
+#### 13. **Name Addition for Account**
 - **Business Function**: Add a name field during account creation.
 - **Sources of Inputs**: User-provided name.
 - **Validation**: Ensure the name is valid and not empty.
@@ -481,7 +481,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 14. **Check Account Status**
+#### 14. **Account Status Check**
 - **Business Function**: Check if an account is active or inactive.
 - **Sources of Inputs**: User inputs account ID.
 - **Validation**: Ensure the account exists.
@@ -490,7 +490,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 15. **Make Deposits**
+#### 15. **Deposit Funds**
 - **Business Function**: Deposit funds into an account.
 - **Sources of Inputs**: User-provided account ID and deposit amount.
 - **Validation**: Ensure the deposit amount is positive and the account is valid.
@@ -499,7 +499,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 16. **Withdraw Funds**
+#### 16. **Fund Withdrawal**
 - **Business Function**: Withdraw funds from an account.
 - **Sources of Inputs**: User-provided account ID and withdrawal amount.
 - **Validation**: Ensure sufficient balance and valid account.
@@ -508,7 +508,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 17. **Error Handling for Invalid Operations**
+#### 17. **Invalid Operation Error Handling**
 - **Business Function**: Display error messages for failed operations.
 - **Sources of Inputs**: User actions triggering invalid operations (e.g., incorrect data).
 - **Validation**: Identify the type of invalid input.
@@ -526,8 +526,8 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 19. **Sort and Filter Accounts**
-- **Business Function**: Sort and filter accounts by balance, currency, or status.
+#### 19. **Account Sorting and Filtering**
+- **Business Function**: Arrange and filter accounts by balance, currency, or status.
 - **Sources of Inputs**: User-selected sorting criteria.
 - **Validation**: Ensure valid sorting criteria.
 - **Processing**: Query the database and return sorted accounts.
@@ -535,12 +535,57 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 
 ---
 
-#### 20. **Check Currency Support**
+#### 20. **Currency Support Verification**
 - **Business Function**: Verify which currencies are supported.
 - **Sources of Inputs**: User selects from a list of available currencies.
 - **Validation**: Only supported currencies should be displayed.
 - **Processing**: Query configuration file for supported currencies.
 - **Outputs**: Display supported currencies.
+
+## **5. Interface Requirements**
+
+### Main Interfaces in the Project
+
+#### 1. **Frontend User Interface (Vue.js)**
+
+- **Function**: Provides a user-friendly interface for bank customers to interact with the system. Includes components such as:
+  - **User Registration Interface**: Allows users to create accounts with fields for name, currency, and country. Built with Vue and styled with CSS. Provides clear instructions and error messages.
+  - **Account Viewing Interface**: Enables bank administrators to view account details in a structured, well-organized manner.
+  - **Connection Testing Button**: Visible button for users to test the connection with the backend, providing prompt feedback on connection status.
+
+#### 2. **RESTful API Interface (Flask)**
+
+- **Function**: Acts as the communication bridge between the frontend and backend.
+  - **Methods**: Defines RESTful endpoints for **GET**, **POST**, **PUT**, and **DELETE** requests.
+  - **Purpose**: Facilitates account-related operations by handling requests and responses using Flask and SQLAlchemy.
+
+#### 3. **Database Interface (PostgreSQL via Flask-SQLAlchemy)**
+
+- **Function**: Manages interactions between the backend and the PostgreSQL database.
+  - **Operations**: Supports reading, updating, creating, and deleting data.
+  - **Tools**: Flask-SQLAlchemy is used to facilitate database queries, data retrieval, and manipulation.
+
+#### 4. **Azure Cloud Interface**
+
+- **Function**: Manages the interaction between the application and the Azure cloud platform.
+  - **Operations**: Handles resource deployment and management via **Azure CLI** or **Azure portal**.
+  - **Purpose**: Hosts all application resources, ensuring scalability and cloud-native integration.
+
+#### 5. **GitHub Interface**
+
+- **Function**: Provides version control and collaboration tools for developers.
+  - **Operations**: Manages repositories for different components of the application, allowing for code reviews, pull requests, and versioning.
+  - **Purpose**: Ensures streamlined development, branching, and automated deployment through **GitHub Workflows**.
+
+#### 6. **Testing Interface (Pytest)**
+
+- **Function**: Ensures code quality and functionality through unit testing.
+  - **Operations**: Includes test cases, fixtures, and assertions to validate various aspects of the application.
+  - **Purpose**: Facilitates continuous testing to ensure the system meets specified functional criteria.
+
+
+
+
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
 - Describe engineering algorithms and business rules to be used in general terms  
