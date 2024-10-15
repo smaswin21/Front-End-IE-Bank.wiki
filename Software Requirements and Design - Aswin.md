@@ -756,6 +756,11 @@ System maintenance ensures the system remains performant and functional with min
 
 ![Homepage Screenshot](./images/Page1.png)
 
+### **B. Accessing the Account**
+
+![Account Screenshot](./images/Page2.png)
+
+
 
 
 ### **A. Accessing the Homepage**
