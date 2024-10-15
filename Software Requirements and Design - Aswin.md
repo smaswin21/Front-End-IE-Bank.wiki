@@ -22,7 +22,7 @@
    - b. [Maintenance and Support](#b-maintenance-and-support)
    - c. [Performance, Capacity, and Scalability](#c-performance-capacity-and-scalability)
    - d. [Technical Reviews, Audits, and Walk-Through](#d-technical-reviews-audits-and-walk-through)
-7. [Software Modelling](#7-software-modelling)
+8. [Software Modelling](#8-software-modelling)
    - a. [Use Case and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Class Model](#b-class-model)
    - c. [Database Modelling](#c-database-modelling)
@@ -727,13 +727,41 @@ System maintenance ensures the system remains performant and functional with min
 5. **User Support**:
    - Ensure user-facing documentation and self-service tools (like an FAQ) are available to help users troubleshoot common issues.
 
+## **1. Software Modelling**
+
+### **Use Case and Sequential model**
+
+### **A. Accessing the Homepage**
+
+1. **Use Case**: Accessing the IE Bank System Homepage
+   - **Actors**: Bank Users
+   - **Precondition**: User opens the IE Bank system in a web browser.
+   - **Main Flow**:
+     1. The user accesses the homepage.
+     2. The user is presented with two options:
+        - **Skull Component**: Displays database information on the website.
+        - **Accounts Component**: Retrieves user information via API and displays all users in the database.
+   - **Post_condition**: The user remains on the homepage, ready to proceed with their banking activities.
+
+2. **Sequential Flow**:
+   - **Step 1**: User opens the homepage.
+   - **Step 2**: User selects either the Skull or Accounts component.
+   - **Step 3**: Depending on the selection:
+     - **Skull Component**: System loads database information onto the homepage.
+     - **Accounts Component**: System fetches user data via API and displays it.
+   - **Step 4**: The homepage updates based on the selected component.
+
+### Notes
+- The system ensures that the user is always returned to the homepage, regardless of their choice.
+
+<img src="https://drive.google.com/file/d/1Iovm6gcsPhBabvcvRokVk0WeF5XNOaDR/view?usp=sharing" alt="IE Bank Corp Frontend" width="600"/>
+
+<br/>
 
 
 
 
-## Software modelling
 
-### Use Case and Sequential model
 
 <!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
 
