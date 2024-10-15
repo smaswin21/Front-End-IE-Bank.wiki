@@ -286,6 +286,14 @@ The **Bank Account Management System** combines a **client-server model** with a
 
 #### System Architecture Design:
 
+
+
+<img src="https://drive.google.com/file/d/1zgYPkRU8MCISInS4W2T15vHFW33zC2NM/view?usp=drive_link" alt="IE Bank Corp System Architecture Design" width="600"/>
+
+<br/>
+
+
+
 - **Flask Application**:
 
   - Utilizes the **Flask** framework to handle incoming HTTP requests and process backend logic.
