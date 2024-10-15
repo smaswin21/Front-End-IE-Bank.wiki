@@ -16,8 +16,12 @@
    - c. [Release Strategy and Environments Design](#c-release-strategy-and-environments-design)
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
-6. [Non-functional Requirements](#6-non-functional-requirements)
-   - a. [System Maintenance and Support](#a-system-maintenance-and-support)
+6. [Data Management][#6-data-management]
+7. [Non-functional Requirements](#6-non-functional-requirements)
+   - a. [Security, Availability, Reliability, Recoverability, and Business Continuity](#a-security-availability-reliability-recoverability-and-business-continuity)
+   - b. [Maintenance and Support](#b-maintenance-and-support)
+   - c. [Performance, Capacity, and Scalability](#c-performance-capacity-and-scalability)
+   - d. [Technical Reviews, Audits, and Walk-Through](#d-technical-reviews-audits-and-walk-through)
 7. [Software Modelling](#7-software-modelling)
    - a. [Use Case and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Class Model](#b-class-model)
@@ -542,6 +546,7 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 - **Processing**: Query configuration file for supported currencies.
 - **Outputs**: Display supported currencies.
 
+
 ## **5. Interface Requirements**
 
 ### Main Interfaces in the Project
@@ -583,6 +588,12 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
   - **Operations**: Includes test cases, fixtures, and assertions to validate various aspects of the application.
   - **Purpose**: Facilitates continuous testing to ensure the system meets specified functional criteria.
 
+
+## **6. Data Management**
+
+
+
+## **7. Non-functional Requirements**
 
 
 
