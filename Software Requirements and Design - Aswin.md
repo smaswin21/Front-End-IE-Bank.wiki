@@ -596,90 +596,140 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 ## **6. Data Management**
 
 
-
-
-
-
-
 ## **7. Non-functional Requirements**
 
+### Non-functional Requirements
+
+#### 1. **Security**
+
+Security is critical for all environments (DEV, UAT, PROD), ensuring data protection and system integrity.
+
+1. **Data Encryption**: 
+   - **At Rest**: All sensitive data in the Azure Database for PostgreSQL should be encrypted using **AES-256** encryption.
+   - **In Transit**: Use **TLS 1.2 or higher** to ensure data is encrypted while being transmitted between the frontend, backend, and database.
+   
+2. **Access Control**:
+   - Implement **Azure RBAC (Role-Based Access Control)** to restrict access to sensitive resources. Only authorized users should have access to certain functionalities, especially in the PROD environment.
+   - For additional security, use **multi-factor authentication (MFA)** with **Azure Active Directory** for accessing critical components like the database.
+
+3. **Network Security**:
+   - Use **Azure Firewall** and **Network Security Groups (NSGs)** to control network traffic. Ensure that only trusted IP addresses have access to the application in PROD.
+   - Implement **virtual network service endpoints** for securely connecting Azure services.
+
+4. **GitHub Secrets**:
+   - Store sensitive data (e.g., API keys, credentials) securely using **GitHub Secrets** to prevent unauthorized access to critical information during deployment.
+
+5. **Automated Security Scanning**:
+   - Use automated tools like **Azure Security Center** to continuously monitor for vulnerabilities in the DEV, UAT, and PROD environments, ensuring early detection of potential security threats.
+
+---
+
+#### 2. **Availability and Reliability**
+
+Ensuring that the application is available and reliable minimizes downtime and maximizes operational efficiency.
+
+1. **Service Level Agreements (SLA)**:
+   - Aim for an availability SLA of **99.9%** for the application, with minimal downtime for maintenance and deployments.
+   
+2. **Availability Zones**:
+   - For higher availability, deploy the application in multiple **Azure Availability Zones**. This ensures that the system remains operational even in the event of a data center failure.
+
+3. **Uptime Monitoring**:
+   - The DEV environment should be connected to the **Azure Log Stream** for real-time monitoring of the application, while monitoring for UAT will be set up after gaining proper permissions.
+   
+4. **Redundant Backups**:
+   - Ensure regular **automatic backups** of the database and configuration files in all environments to minimize data loss in case of failure.
+
+5. **Auto-scaling**:
+   - Use **Azure App Service Autoscale** to automatically adjust the number of running instances based on user load, ensuring reliability during traffic spikes.
+
+---
+
+#### 3. **Recoverability**
+
+In case of a failure or disaster, the system should be able to recover quickly with minimal data loss.
+
+1. **Point-in-Time Recovery**:
+   - Enable **point-in-time recovery** for the Azure Database for PostgreSQL, allowing the system to be restored to a previous state in case of failure.
+
+2. **Azure Site Recovery**:
+   - Set up **Azure Site Recovery** to replicate the web application to a secondary location, ensuring quick failover in case of a disaster in the primary region.
+
+3. **Disaster Recovery Plan**:
+   - Implement a formal **disaster recovery plan** with defined **Recovery Time Objective (RTO)** of 30 minutes and **Recovery Point Objective (RPO)** of 15 minutes.
+
+4. **Backup Testing**:
+   - Regularly test backups and recovery processes in both UAT and PROD environments to ensure readiness in case of a disaster.
+
+5. **Automated Failover**:
+   - Configure **Azure Database for PostgreSQL Flexible Server** for automatic failover in the event of a failure, ensuring minimal downtime.
+
+---
+
+#### 4. **Business Continuity**
+
+The system should ensure that business-critical functions are maintained even during outages or disasters.
+
+1. **Critical Operations Maintenance**:
+   - Ensure that core banking operations remain functional during a disaster by using **Azure Traffic Manager** to route traffic to alternative servers or regions.
+
+2. **Communication Plan**:
+   - In case of an incident, alerts should be sent to key stakeholders via **Azure Monitor**, and a communication channel should be in place to coordinate recovery efforts.
+
+3. **RTO and RPO Compliance**:
+   - Set an RTO of 30 minutes and an RPO of 15 minutes for key business operations, ensuring that any outage or data loss is minimal and quickly recovered.
+
+4. **Periodic Drills**:
+   - Conduct quarterly business continuity drills simulating disaster scenarios to ensure that the recovery plan works as expected and stakeholders are well-prepared.
+
+5. **Minimal Customer Impact**:
+   - Ensure the application frontend has minimal disruptions during a disaster to maintain confidence and trust with users.
+
+---
+
+#### 5. **Cost Management**
+
+Efficient cost management is essential for optimizing resource usage and minimizing unnecessary expenses.
+
+1. **Cost Monitoring**:
+   - Use **Azure Cost Management and Billing** to monitor and manage real-time costs across DEV, UAT, and PROD environments.
+
+2. **Autoscaling**:
+   - Implement **Azure Autoscale** to dynamically adjust resources based on demand, helping reduce costs during low-traffic periods.
+
+3. **Cost Alerts**:
+   - Set cost thresholds and configure **Azure alerts** to notify the team if spending exceeds predefined limits, preventing unexpected cost spikes.
+
+4. **Reserved Instances**:
+   - For known, long-term workloads, leverage **Azure Reserved Instances** for savings compared to pay-as-you-go pricing.
+
+5. **Resource Tagging**:
+   - Use **Azure Resource Tagging** to track spending per department or project, making it easier to identify cost-saving opportunities.
+
+---
+
+#### 6. **System Maintenance and Support**
+
+System maintenance ensures the system remains performant and functional with minimal downtime.
+
+1. **Version Control**:
+   - Use **GitHub** for version control, ensuring that all changes are properly documented and can be reverted if needed.
+
+2. **Patch Management**:
+   - Apply regular patches and updates via **Azure Update Management**, with testing in DEV and UAT environments before rolling out to PROD.
+
+3. **Automated Monitoring**:
+   - Use **Azure Monitor** and **Application Insights** to automatically monitor system health and trigger alerts for any anomalies.
+
+4. **Incident Management**:
+   - Set up **Azure Service Health** to notify the team of incidents, providing guidance on resolution steps.
+
+5. **User Support**:
+   - Ensure user-facing documentation and self-service tools (like an FAQ) are available to help users troubleshoot common issues.
 
 
 
-<!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
-- Describe engineering algorithms and business rules to be used in general terms  
-- Describe sources of inputs (manual data entry, read files, etc.) 
-- Describe the range of validity of input and validation  
-- Describe any processing requirements: such as validity checks, sequence of operations, error handling, or responses to abnormal situations and degraded operations  
-- Describe the outputs required: such as report formats, plotting, etc. 
-- Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
--->
 
-### Non-functional requirements
-
-#### Security
-
-<!-- TODO: describe 5 non functional requirements for application system security controls applied for each environment;
-
-Reference links:
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
--->
-
-#### Availability and reliability
-
-<!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
-
-Reference links:
-- Service Level Agreements (SLA) for Azure Services: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1
-- Product availability: https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/
-- Azure reliability documentation: https://learn.microsoft.com/en-us/azure/reliability/overview
-- Reliability guides by service: https://learn.microsoft.com/en-us/azure/reliability/overview-reliability-guidance
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
-
--->
-
-#### Recoverability
-
-<!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
-
-Reference links:
-- Disaster recovery overview: https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
--->
-
-#### Business Continuity
-
-<!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
-
-Reference links:
-- Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
--->
-
-#### Cost management
-
-<!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
-
-Reference links:
-- Gets started: Manage cloud costs: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/get-started/manage-costs
-- Azure App Service: https://azure.microsoft.com/en-us/pricing/details/app-service/linux
-- PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
--->
-
-#### System maintenance and support
-
-<!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
-
-Reference links:
-- Azure Monitor overview: https://learn.microsoft.com/en-us/azure/azure-monitor/overview
-- Azure Application Insights overview: https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview
-- Overview of Log Analytics in Azure Monitor: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview
-- Apply design principles and advanced operations: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/design-principles
-- Workload operations in cloud management: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/considerations/workload
-
--->
 
 ## Software modelling
 
