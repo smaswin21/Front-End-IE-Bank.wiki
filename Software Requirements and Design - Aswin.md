@@ -1070,6 +1070,9 @@ SKU: B1 (1 vCore, 1.75 GiB memory)
 - This setup provides adequate resources to mirror a production environment while maintaining cost efficiency during the testing phase. The setup supports necessary capacity for testing with realistic user loads and database interactions.
 
 
+Github Workflow Directory: [ie-bank-be/workflow](https://github.com/smaswin21/Banking_Infra/tree/main/.github/workflows)
+
+
 ## 10. **Software Quality Assurance (SQA) Requirements**
 
 Software Quality Assurance (SQA) ensures that the IE Bank Account Management System adheres to the following quality standards:
