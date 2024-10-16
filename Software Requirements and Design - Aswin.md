@@ -25,9 +25,10 @@
    - e. [Cost Management](#e-cost-management)
    - f. [System Maintenance and Support](#f-system-maintenance-and-support)
 8. [Software Modelling](#8-software-modelling)
-   - a. [Use Case and Sequential Model](#a-use-case-and-sequential-model)
-   - b. [Class Model](#b-class-model)
-   - c. [Database Modelling](#c-database-modelling)
+   - a. [Use Cases and Sequential Model](#a-use-case-and-sequential-model)
+   - b. [Entity Relationship Diagram](#b-entity-relationship-diagram)
+   - c. [Data Flow Diagram](#c-data-flow-diagram)
+   - d. [Testing Strategy](#d-testing-strategy)
 9. [Software Quality Assurance (SQA) Requirements](#9-software-quality-assurance-sqa-requirements)
    - a. [Test Plan](#a-test-plan)
 
@@ -807,7 +808,7 @@ Maintain system performance with minimal downtime.
 
 ## **8. Software Modelling**
 
-### **Use Case and Sequential model**
+### **A. Use Case and Sequential Model**
 
 ### **A. Accessing the Homepage**
 
@@ -926,13 +927,179 @@ The **Account** class is the primary class in the application and contains six k
 
 ![Homepage Screenshot](./images/MODELS.png)
 
-### Entity relationship diagram
+### **B. Entity Relationship Diagram**
 
 <!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
 
-### Data flow diagram
+### **C. Data Flow Diagram**
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+
+### **D. Testing Strategy**
+
+### Overview
+
+* Comprehensive unit and functional tests have been developed for the backend API to ensure robust functionality and reliability.
+
+* These tests are documented within the Requirements & Design Document to maintain clarity and facilitate future maintenance.
+
+### **Functional Tests**
+
+Functional tests are designed to validate each API endpoint, ensuring they respond correctly to various HTTP requests and handle data appropriately.
+
+#### Test Cases
+
+1. **Retrieve All Accounts**
+   - **Endpoint:** `GET /accounts`
+   - **Description:** Fetches a list of all bank accounts.
+   - **Expected Outcome:** HTTP status code `200 OK`.
+
+2. **Access Invalid Route**
+   - **Endpoint:** `GET /wrong_path`
+   - **Description:** Attempts to access a non-existent route.
+   - **Expected Outcome:** HTTP status code `404 Not Found`.
+
+3. **Create a New Account**
+   - **Endpoint:** `POST /accounts`
+   - **Description:** Creates a new bank account with specified details.
+   - **Payload:** 
+     ```json
+     {
+       "name": "John Doe",
+       "currency": "€",
+       "country": "Spain"
+     }
+     ```
+   - **Expected Outcome:** HTTP status code `200 OK`.
+
+4. **Update an Existing Account**
+   - **Endpoint:** `PUT /accounts/1`
+   - **Description:** Updates the name of the account with ID `1`.
+   - **Payload:** 
+     ```json
+     {
+       "name": "Dev-Aswin"
+     }
+     ```
+   - **Expected Outcome:** HTTP status code `200 OK`.
+
+5. **Delete an Account**
+   - **Endpoint:** `DELETE /accounts/1`
+   - **Description:** Deletes the account with ID `1`.
+   - **Expected Outcome:** HTTP status code `200 OK`.
+
+6. **Retrieve Account by ID**
+   - **Endpoint:** `GET /accounts/1`
+   - **Description:** Fetches details of the account with ID `1`.
+   - **Expected Outcome:** HTTP status code `200 OK`.
+
+### Functional Test Implementation
+
+```python
+from iebank_api import app
+import pytest
+
+def test_get_accounts(testing_client):
+    response = testing_client.get('/accounts')
+    assert response.status_code == 200
+
+def test_dummy_wrong_path():
+    with app.test_client() as client:
+        response = client.get('/wrong_path')
+        assert response.status_code == 404
+
+def test_create_account(testing_client):
+    response = testing_client.post('/accounts', json={'name': 'John Doe', 'currency': '€', 'country' : 'Spain'})
+    assert response.status_code == 200
+
+def test_update_account(testing_client):
+    testing_client.post(
+        "/accounts", json={"name": "John Doe", "country": "Spain", "currency": "€"}
+    )  
+    response = testing_client.put("/accounts/1", json={"name": "Dev-Aswin"})
+    assert response.status_code == 200
+
+def test_delete_account(testing_client):
+    response = testing_client.post(
+        "/accounts", json={"name": "John Doe", "country": "Spain", "currency": "€"}
+    )
+    response = testing_client.delete("/accounts/1")
+    assert response.status_code == 200
+
+def test_get_account_by_id(testing_client):
+    response = testing_client.post(
+        "/accounts", json={"name": "John Doe", "country": "Spain", "currency": "€"}
+    )
+    response = testing_client.get("/accounts/1")
+    assert response.status_code == 200
+```
+
+
+### **Unit Tests**
+
+Unit tests focus on the **Account** model, ensuring that the data attributes and methods behave as expected.
+
+### Test Cases
+
+
+### 1. **Create Account**
+
+- **Description**: Verifies that a new Account instance initializes with correct attributes.
+- **Assertions**:
+  - `name` is correctly set.
+  - `currency` is correctly set.
+  - `country` is correctly set.
+  - `account_number` is generated and not `None`.
+  - `balance` is initialized to `0.0`.
+  - `status` is set to `'Active'`.
+
+---
+
+### 2. **Deactivate Account**
+
+- **Description**: Tests the deactivation method of the Account model.
+- **Assertions**:
+  - `status` is updated to `'Inactive'`.
+
+---
+
+### 3. **Update Account Status**
+
+- **Description**: Ensures that updating the status attribute works correctly.
+- **Assertions**:
+  - `status` is correctly updated to `'Inactive'`.
+
+---
+
+```python
+from iebank_api.models import Account
+import pytest
+
+def test_create_account():
+    account = Account('John Doe', '€', "Spain")
+    assert account.name == 'John Doe'
+    assert account.currency == '€'
+    assert account.country == "Spain"
+    assert account.account_number is not None
+    assert account.balance == 0.0
+    assert account.status == 'Active'
+
+def test_deactivate_account():
+    account = Account('John Doe', '€', "Spain")
+    account.__deactivate__()
+    assert account.status == 'Inactive'
+
+def test_update_account_status():
+    account = Account('John Doe', '€', "Spain")
+    account.status = 'Inactive'
+    assert account.status == 'Inactive'
+´´´
+
+**GitHub Directory**
+
+The tests are organized within the backend repository as follows:
+
+Backend Tests Directory: ie-bank-be/tests
 
 ## Design
 
@@ -954,9 +1121,6 @@ Reference links:
 
 There should be a mockup for every different view in the application
 -->
-
-
-
 
 ### Environments design
 
