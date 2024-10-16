@@ -944,6 +944,8 @@ The **Account** class is the primary class in the application and contains six k
 
 ### A. **Infrastructure Architecture Design**
 
+![Homepage Screenshot](./images/infra_Aswin.png)
+
 ###  B. **GUI Mockups**
 
 * Home Page --> 
@@ -980,6 +982,91 @@ Deployment is automated using **Azure**, which ensures consistent delivery acros
 #### 3. User Acceptance Testing (UAT) Environment
 - **Purpose**: Validate the application by business analysts before production release.
 - **Configuration**: Designed to mimic the **Production Environment** to ensure reliable testing and validation.
+
+### E. **Git Workflow Strategy**
+
+In our project, we adhere to a Git Feature Branch workflow that ensures a smooth and structured process for deploying code changes to both the **Development** and **User Acceptance Testing (UAT)** environments. The following configurations and conditions are implemented to meet this workflow strategy.
+
+### #Branch Protection and Pull Request Rules
+
+#### 1. Branch Protection:
+- The **main** branch is protected across all repositories (Frontend, Backend, and Infrastructure) to prevent direct commits.
+- All changes must be made via pull requests (PRs) that require approval before merging.
+
+#### 2. Pull Request Workflow:
+- The **main** branch is configured to require PRs for all modifications.
+- The rule ensures that no direct changes are made to the main branch without proper review.
+
+### Workflow Conditions
+
+We have configured GitHub workflows with the following strategies:
+
+- **Development Environment**:
+  - Any branch can trigger automatic deployment to the Development environment upon every code commit.
+  - This ensures continuous integration and testing in the development phase without impacting the main production branch.
+
+- **User Acceptance Testing (UAT) Environment**:
+  - UAT is configured to be triggered **only** when a pull request is made to the main branch.
+  - This ensures that only validated changes are tested in the UAT environment, mimicking a near-production setup.
+
+### GitHub Workflow Configurations
+
+Our workflows across **Frontend**, **Backend**, and **Infrastructure** repositories are identical and follow these principles:
+
+#### 1. Development Workflow:
+
+- Triggered on any commit to any branch **except** the `main` branch.
+- **Actions**:
+  - Build the code.
+  - Deploy to the Development environment.
+
+```yaml
+on: [push]
+branches-ignore:
+  - main
+jobs:
+  - build
+  - deploy-development
+```
+
+#### 2. UAT Workflow:
+
+- Triggered on any pull request (PR) to the main branch.
+- **Actions:**
+  - Build the code.
+  - Deploy to the UAT environment.
+
+```yaml
+on: [pull_request]
+branches:
+  - main
+jobs:
+  - build
+  - deploy-uat
+```
+
+#### 3. Manual Triggering:
+
+- Both workflows support manual triggering, allowing for flexibility during deployment and testing.
+- This can be initiated via the GitHub UI, enabling additional control when necessary.
+
+#### 4. UAT Environment Capacity Setup
+
+For the UAT environment, we use the following Azure resources:
+
+Azure PostgreSQL Flexible Server:
+
+* Tier: Burstable
+
+* SKU: Standard_B1ms (1 vCore, 2 GiB memory, 640 max IOPS)
+
+**Azure App Service Plan for Linux:**
+
+Plan: Basic Service Plan
+
+SKU: B1 (1 vCore, 1.75 GiB memory)
+
+- This setup provides adequate resources to mirror a production environment while maintaining cost efficiency during the testing phase. The setup supports necessary capacity for testing with realistic user loads and database interactions.
 
 
 ## 10. **Software Quality Assurance (SQA) Requirements**
