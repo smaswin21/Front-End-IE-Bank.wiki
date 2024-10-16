@@ -941,9 +941,9 @@ The **Account** class is the primary class in the application and contains six k
 
 ### A. **Infrastructure Architecture Design**
 
-##  B. **GUI Mockups**
+###  B. **GUI Mockups**
 
-##  C. **Release Strategy**
+### C. **Release Strategy**
 
 <!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
 
