@@ -33,7 +33,7 @@
    - b. [GUI Mockups](#b-gui-mockups)
    - c. [Release Strategy](#c-release-strategy)
 10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
-   - a. [Testing Strategy](#a-testing-strategy)
+
 
 ---
 
