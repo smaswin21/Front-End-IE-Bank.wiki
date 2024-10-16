@@ -937,6 +937,8 @@ The **Account** class is the primary class in the application and contains six k
 
 ![Homepage Screenshot](./images/DD.png)
 
+<br/>
+
 ## 9. Design
 
 ### A. **Infrastructure Architecture Design**
