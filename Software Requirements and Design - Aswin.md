@@ -1034,7 +1034,6 @@ def test_get_account_by_id(testing_client):
     assert response.status_code == 200
 ```
 
-
 ### **Unit Tests**
 
 Unit tests focus on the **Account** model, ensuring that the data attributes and methods behave as expected.
@@ -1042,7 +1041,7 @@ Unit tests focus on the **Account** model, ensuring that the data attributes and
 ### Test Cases
 
 
-### 1. **Create Account**
+#### 1. **Create Account**
 
 - **Description**: Verifies that a new Account instance initializes with correct attributes.
 - **Assertions**:
@@ -1055,7 +1054,7 @@ Unit tests focus on the **Account** model, ensuring that the data attributes and
 
 ---
 
-### 2. **Deactivate Account**
+#### 2. **Deactivate Account**
 
 - **Description**: Tests the deactivation method of the Account model.
 - **Assertions**:
@@ -1063,7 +1062,7 @@ Unit tests focus on the **Account** model, ensuring that the data attributes and
 
 ---
 
-### 3. **Update Account Status**
+#### 3. **Update Account Status**
 
 - **Description**: Ensures that updating the status attribute works correctly.
 - **Assertions**:
@@ -1093,13 +1092,13 @@ def test_update_account_status():
     account = Account('John Doe', '€', "Spain")
     account.status = 'Inactive'
     assert account.status == 'Inactive'
-´´´
+```
 
 **GitHub Directory**
 
 The tests are organized within the backend repository as follows:
 
-Backend Tests Directory: ie-bank-be/tests
+Backend Tests Directory: [ie-bank-be/tests](https://github.com/smaswin21/Back-End-IE-Bank/tree/main/tests)
 
 ## Design
 
