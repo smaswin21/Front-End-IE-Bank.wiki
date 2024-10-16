@@ -806,7 +806,7 @@ The account's name is successfully updated and reflected in the system.
 
 ![Homepage Screenshot](./images/submit_2.png)
 
-### Use Case: Delete Account
+### **E. Delete Account**
 
 #### Description:
 Users can delete an existing account through a straightforward process.
@@ -827,7 +827,26 @@ The account is successfully deleted and no longer appears in the user's account 
 
 ![Homepage Screenshot](./images/after_delete.png)
 
+### **F. Class Model: Account**
 
+#### Description:
+The **Account** class is the primary class in the application and contains six key attributes.
+
+#### Attributes:
+1. **Account ID**: Unique identifier for each account.
+2. **Account Name**: The name associated with the account.
+3. **Account Balance**: The current balance in the account.
+4. **Currency**: The currency type for the account balance.
+5. **Country**: The country associated with the account.
+6. **Creation Date**: The date when the account was created.
+
+* Class Model ->
+
+![Homepage Screenshot](./images/Page4.png)
+
+* Models Description -> 
+
+![Homepage Screenshot](./images/Page4.png)
 
 ### Entity relationship diagram
 
