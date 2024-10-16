@@ -987,7 +987,7 @@ Deployment is automated using **Azure**, which ensures consistent delivery acros
 
 In our project, we adhere to a Git Feature Branch workflow that ensures a smooth and structured process for deploying code changes to both the **Development** and **User Acceptance Testing (UAT)** environments. The following configurations and conditions are implemented to meet this workflow strategy.
 
-### #Branch Protection and Pull Request Rules
+### Branch Protection and Pull Request Rules
 
 #### 1. Branch Protection:
 - The **main** branch is protected across all repositories (Frontend, Backend, and Infrastructure) to prevent direct commits.
