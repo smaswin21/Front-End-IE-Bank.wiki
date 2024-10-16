@@ -931,11 +931,11 @@ The **Account** class is the primary class in the application and contains six k
 
 ### **B. Entity Relationship Diagram**
 
-<!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
+![Homepage Screenshot](./images/ER.png)
 
 ### **C. Data Flow Diagram**
 
-<!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+![Homepage Screenshot](./images/DD.png)
 
 ## 9. Design
 
