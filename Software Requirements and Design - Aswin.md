@@ -17,11 +17,13 @@
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Data Management](#6-data-management)
-7. [Non functional Requirements](#7-non-functional-requirements)
-   - a. [Security Availability Reliability Recoverability and Business Continuity](#a-security-availability-reliability-recoverability-and-business-continuity)
-   - b. [Maintenance and Support](#b-maintenance-and-support)
-   - c. [Performance Capacity, and Scalability](#c-performance-capacity-and-scalability)
-   - d. [Technical Reviews Audits and Walk-Through](#d-technical-reviews-audits-and-walk-through)
+7. [Non-functional Requirements](#7-non-functional-requirements)
+   - a. [Security](#a-security)
+   - b. [Availability and Reliability](#b-availability-and-reliability)
+   - c. [Recoverability](#c-recoverability)
+   - d. [Business Continuity](#d-business-continuity)
+   - e. [Cost Management](#e-cost-management)
+   - f. [System Maintenance and Support](#f-system-maintenance-and-support)
 8. [Software Modelling](#8-software-modelling)
    - a. [Use Case and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Class Model](#b-class-model)
@@ -597,138 +599,213 @@ The application follows a **Continuous Integration/Continuous Deployment (CI/CD)
 ## **6. Data Management**
 
 
+### **a. Data Management Requirements**
+
+Effective data management is critical for the bank account management system to ensure data integrity, security, and compliance with regulatory standards. The system must handle sensitive financial information reliably and efficiently, supporting both operational needs and analytical processes.
+
+#### **a.1 Primary Data Sources**
+
+- **User Interactions:**
+  - **Frontend Application:** Captures user inputs for creating, viewing, updating, and deleting bank accounts.
+- **Backend Services:**
+  - **API Endpoints:** Facilitate communication between the frontend and the database, handling CRUD operations for account data.
+- **External Services:**
+  - **Azure Services:** Manage infrastructure-related data and configurations.
+
+#### **a.2 Data Repositories**
+
+- **Azure PostgreSQL Flexible Server:**
+  - **Purpose:** Serves as the primary relational database for storing bank account information.
+  - **Configuration:**
+    - **Tier:** Burstable
+    - **SKU:** Standard_B1ms
+    - **Specifications:** 1 vCore, 2 GiB memory, 640 max IOPS
+- **SQLite (Local Development):**
+  - **Purpose:** Facilitates local development and testing by providing a lightweight database solution.
+- **Version Control Repositories:**
+  - **Frontend:** [ie-bank-fe](https://github.com/IE-BCSAI-2024/ie-bank-fe)
+  - **Backend:** [ie-bank-be](https://github.com/IE-BCSAI-2024/ie-bank-be)
+  - **Infrastructure:** [ie-bank-infra](https://github.com/IE-BCSAI-2024/ie-bank-infra)
+
+### **b. Data Retention**
+
+- **Retention Policy:**
+  - **Active Data:** Retained indefinitely for ongoing operations and real-time processing.
+  - **Inactive Data:** Archived after 7 years in compliance with banking regulations.
+- **User Data:**
+  - **Account Information:** Retained as long as the account is active or until the user requests deletion.
+  - **Transaction History:** Retained for a minimum of 10 years to meet legal and auditing requirements.
+
+### **c. Data Archival**
+
+- **Archival Strategy:**
+  - **Automated Archival:** Implement automated scripts to transfer inactive data from the primary PostgreSQL database to Azure Blob Storage.
+  - **Compression:** Archive data in compressed formats to optimize storage usage.
+- **Access Control:**
+  - **Restricted Access:** Ensure archived data is accessible only to authorized personnel for compliance and auditing purposes.
+- **Retention Compliance:**
+  - **Regulatory Adherence:** Ensure archival processes comply with financial industry regulations and data protection laws.
+
+### **d. Data Warehousing**
+
+- **Purpose:**
+  - **Analytical Processing:** Support business intelligence and reporting needs by aggregating data from various sources.
+- **Azure Data Warehouse:**
+  - **Implementation:** Utilize Azure Synapse Analytics to create a scalable data warehouse solution.
+  - **Data Integration:** Implement ETL (Extract, Transform, Load) processes to integrate data from PostgreSQL and other sources.
+- **Reporting Tools:**
+  - **Business Intelligence:** Integrate with tools like Power BI to enable data visualization and advanced analytics for decision-making.
+- **Data Governance:**
+  - **Quality Assurance:** Ensure data accuracy, consistency, and reliability within the data warehouse.
+  - **Security Measures:** Implement role-based access controls and encryption to protect sensitive data in the warehouse.
+
+### **e. Data Security and Compliance**
+
+- **Encryption:**
+  - **At Rest:** Encrypt all sensitive data stored in databases and archives using AES-256 encryption.
+  - **In Transit:** Utilize TLS/SSL protocols to secure data transmission between frontend, backend, and databases.
+- **Access Control:**
+  - **Role-Based Access:** Implement strict access controls to ensure only authorized users can access or modify sensitive data.
+- **Compliance Standards:**
+  - **Regulatory Compliance:** Adhere to GDPR, PCI DSS, and other relevant financial data protection regulations.
+- **Audit Trails:**
+  - **Logging:** Maintain detailed logs of all data access and modifications for auditing and compliance verification.
+
+### **f. Backup and Recovery**
+
+- **Backup Strategy:**
+  - **Regular Backups:** Perform daily backups of the PostgreSQL database to ensure data can be restored in case of failure.
+  - **Offsite Storage:** Store backups in multiple geographic locations to protect against regional disasters.
+- **Recovery Plan:**
+  - **Disaster Recovery:** Develop and maintain a disaster recovery plan to restore services with minimal downtime.
+  - **Testing:** Regularly test backup and recovery procedures to ensure reliability and effectiveness.
+
+---
+
+By implementing these data management strategies, the bank account management system will ensure secure, reliable, and compliant handling of all data, supporting both operational efficiency and strategic decision-making.
+
 ## **7. Non-functional Requirements**
 
-### Non-functional Requirements
-
-#### 1. **Security**
-
+### A. **Security**
 Security is critical for all environments (DEV, UAT, PROD), ensuring data protection and system integrity.
 
-1. **Data Encryption**: 
-   - **At Rest**: All sensitive data in the Azure Database for PostgreSQL should be encrypted using **AES-256** encryption.
-   - **In Transit**: Use **TLS 1.2 or higher** to ensure data is encrypted while being transmitted between the frontend, backend, and database.
-   
+1. **Data Encryption**:
+   - **At Rest**: Use **AES-256** encryption for all sensitive data in the Azure Database for PostgreSQL.
+   - **In Transit**: Use **TLS 1.2 or higher** to ensure secure data transmission between the frontend, backend, and database.
+
 2. **Access Control**:
-   - Implement **Azure RBAC (Role-Based Access Control)** to restrict access to sensitive resources. Only authorized users should have access to certain functionalities, especially in the PROD environment.
-   - For additional security, use **multi-factor authentication (MFA)** with **Azure Active Directory** for accessing critical components like the database.
+   - Implement **Azure RBAC** to restrict access, with multi-factor authentication via **Azure AD** for critical components like the database.
 
 3. **Network Security**:
-   - Use **Azure Firewall** and **Network Security Groups (NSGs)** to control network traffic. Ensure that only trusted IP addresses have access to the application in PROD.
-   - Implement **virtual network service endpoints** for securely connecting Azure services.
+   - Use **Azure Firewall** and **Network Security Groups (NSGs)** to control network traffic, ensuring only trusted IP addresses can access the application.
 
 4. **GitHub Secrets**:
-   - Store sensitive data (e.g., API keys, credentials) securely using **GitHub Secrets** to prevent unauthorized access to critical information during deployment.
+   - Store sensitive data securely using **GitHub Secrets** to prevent unauthorized access during deployments.
 
 5. **Automated Security Scanning**:
-   - Use automated tools like **Azure Security Center** to continuously monitor for vulnerabilities in the DEV, UAT, and PROD environments, ensuring early detection of potential security threats.
+   - Utilize **Azure Security Center** to monitor vulnerabilities across DEV, UAT, and PROD environments.
 
 ---
 
-#### 2. **Availability and Reliability**
-
-Ensuring that the application is available and reliable minimizes downtime and maximizes operational efficiency.
+### B. **Availability and Reliability**
+Ensuring the application is available and reliable minimizes downtime and maximizes efficiency.
 
 1. **Service Level Agreements (SLA)**:
-   - Aim for an availability SLA of **99.9%** for the application, with minimal downtime for maintenance and deployments.
-   
+   - Aim for **99.9% availability** for the application, ensuring minimal downtime.
+
 2. **Availability Zones**:
-   - For higher availability, deploy the application in multiple **Azure Availability Zones**. This ensures that the system remains operational even in the event of a data center failure.
+   - Deploy across multiple **Azure Availability Zones** for redundancy and resilience.
 
 3. **Uptime Monitoring**:
-   - The DEV environment should be connected to the **Azure Log Stream** for real-time monitoring of the application, while monitoring for UAT will be set up after gaining proper permissions.
-   
+   - Connect the DEV environment to **Azure Log Stream** for real-time monitoring. UAT monitoring will be set up after permissions are granted.
+
 4. **Redundant Backups**:
-   - Ensure regular **automatic backups** of the database and configuration files in all environments to minimize data loss in case of failure.
+   - Set up **automatic backups** for databases and configuration files across all environments.
 
 5. **Auto-scaling**:
-   - Use **Azure App Service Autoscale** to automatically adjust the number of running instances based on user load, ensuring reliability during traffic spikes.
+   - Use **Azure App Service Autoscale** to automatically adjust resources based on user demand.
 
 ---
 
-#### 3. **Recoverability**
-
-In case of a failure or disaster, the system should be able to recover quickly with minimal data loss.
+### C. **Recoverability**
+The system should recover quickly with minimal data loss in case of a failure or disaster.
 
 1. **Point-in-Time Recovery**:
-   - Enable **point-in-time recovery** for the Azure Database for PostgreSQL, allowing the system to be restored to a previous state in case of failure.
+   - Enable **point-in-time recovery** for the Azure Database for PostgreSQL.
 
 2. **Azure Site Recovery**:
-   - Set up **Azure Site Recovery** to replicate the web application to a secondary location, ensuring quick failover in case of a disaster in the primary region.
+   - Set up **Azure Site Recovery** to replicate the application to a secondary location.
 
 3. **Disaster Recovery Plan**:
-   - Implement a formal **disaster recovery plan** with defined **Recovery Time Objective (RTO)** of 30 minutes and **Recovery Point Objective (RPO)** of 15 minutes.
+   - Define an **RTO of 30 minutes** and an **RPO of 15 minutes** for key business operations.
 
 4. **Backup Testing**:
-   - Regularly test backups and recovery processes in both UAT and PROD environments to ensure readiness in case of a disaster.
+   - Regularly test backups and recovery processes in UAT and PROD environments.
 
 5. **Automated Failover**:
-   - Configure **Azure Database for PostgreSQL Flexible Server** for automatic failover in the event of a failure, ensuring minimal downtime.
+   - Configure **Azure Database for PostgreSQL Flexible Server** for automatic failover in the event of a failure.
 
 ---
 
-#### 4. **Business Continuity**
-
-The system should ensure that business-critical functions are maintained even during outages or disasters.
+### D. **Business Continuity**
+Maintain critical functions during outages or disasters.
 
 1. **Critical Operations Maintenance**:
-   - Ensure that core banking operations remain functional during a disaster by using **Azure Traffic Manager** to route traffic to alternative servers or regions.
+   - Use **Azure Traffic Manager** to ensure core operations remain functional during disasters.
 
 2. **Communication Plan**:
-   - In case of an incident, alerts should be sent to key stakeholders via **Azure Monitor**, and a communication channel should be in place to coordinate recovery efforts.
+   - Use **Azure Monitor** to alert stakeholders during incidents, and establish a communication channel for recovery coordination.
 
 3. **RTO and RPO Compliance**:
-   - Set an RTO of 30 minutes and an RPO of 15 minutes for key business operations, ensuring that any outage or data loss is minimal and quickly recovered.
+   - Set an **RTO of 30 minutes** and an **RPO of 15 minutes** to minimize downtime.
 
 4. **Periodic Drills**:
-   - Conduct quarterly business continuity drills simulating disaster scenarios to ensure that the recovery plan works as expected and stakeholders are well-prepared.
+   - Conduct quarterly drills to simulate disaster scenarios and ensure the recovery plan works as expected.
 
 5. **Minimal Customer Impact**:
-   - Ensure the application frontend has minimal disruptions during a disaster to maintain confidence and trust with users.
+   - Ensure minimal frontend disruptions during a disaster to maintain customer trust.
 
 ---
 
-#### 5. **Cost Management**
-
-Efficient cost management is essential for optimizing resource usage and minimizing unnecessary expenses.
+### E. **Cost Management**
+Optimize resource usage and minimize unnecessary expenses.
 
 1. **Cost Monitoring**:
-   - Use **Azure Cost Management and Billing** to monitor and manage real-time costs across DEV, UAT, and PROD environments.
+   - Use **Azure Cost Management and Billing** for real-time cost tracking across all environments.
 
 2. **Autoscaling**:
-   - Implement **Azure Autoscale** to dynamically adjust resources based on demand, helping reduce costs during low-traffic periods.
+   - Implement **Azure Autoscale** to dynamically adjust resources during peak and low traffic periods.
 
 3. **Cost Alerts**:
-   - Set cost thresholds and configure **Azure alerts** to notify the team if spending exceeds predefined limits, preventing unexpected cost spikes.
+   - Set thresholds with **Azure Alerts** to notify the team of unexpected spending spikes.
 
 4. **Reserved Instances**:
-   - For known, long-term workloads, leverage **Azure Reserved Instances** for savings compared to pay-as-you-go pricing.
+   - Use **Azure Reserved Instances** for long-term workloads to save costs.
 
 5. **Resource Tagging**:
-   - Use **Azure Resource Tagging** to track spending per department or project, making it easier to identify cost-saving opportunities.
+   - Tag resources for more granular cost tracking and management.
 
 ---
 
-#### 6. **System Maintenance and Support**
-
-System maintenance ensures the system remains performant and functional with minimal downtime.
+### F. **System Maintenance and Support**
+Maintain system performance with minimal downtime.
 
 1. **Version Control**:
-   - Use **GitHub** for version control, ensuring that all changes are properly documented and can be reverted if needed.
+   - Use **GitHub** for version control, ensuring all changes are documented and reversible.
 
 2. **Patch Management**:
-   - Apply regular patches and updates via **Azure Update Management**, with testing in DEV and UAT environments before rolling out to PROD.
+   - Apply regular patches via **Azure Update Management**, testing them in DEV and UAT before PROD deployment.
 
 3. **Automated Monitoring**:
-   - Use **Azure Monitor** and **Application Insights** to automatically monitor system health and trigger alerts for any anomalies.
+   - Utilize **Azure Monitor** and **Application Insights** for system health monitoring and automated alerts.
 
 4. **Incident Management**:
-   - Set up **Azure Service Health** to notify the team of incidents, providing guidance on resolution steps.
+   - Use **Azure Service Health** to notify the team of incidents and guide resolution steps.
 
 5. **User Support**:
-   - Ensure user-facing documentation and self-service tools (like an FAQ) are available to help users troubleshoot common issues.
+   - Provide user-facing documentation and self-service tools like FAQs for troubleshooting common issues.
 
-## **1. Software Modelling**
+## **8. Software Modelling**
 
 ### **Use Case and Sequential model**
 
@@ -877,6 +954,9 @@ Reference links:
 
 There should be a mockup for every different view in the application
 -->
+
+
+
 
 ### Environments design
 
