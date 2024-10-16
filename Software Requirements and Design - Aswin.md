@@ -978,7 +978,7 @@ Software Quality Assurance (SQA) ensures that the IE Bank Account Management Sys
 
 By following these SQA requirements, we ensure that the system is reliable, secure, and performs as expected in production environments.
 
-### **A. Testing Strategy**
+### A. **Testing Strategy**
 
 ### 1. Testing Approach
 
@@ -1174,7 +1174,7 @@ The tests are organized within the backend repository as follows:
 
 Backend Tests Directory: [ie-bank-be/tests](https://github.com/smaswin21/Back-End-IE-Bank/tree/main/tests)
 
-### 4. User Acceptance Testing (UAT)
+### User Acceptance Testing (UAT)
 
 - **Objective**: 
   - Validate usability and ensure the system meets user needs before release.
