@@ -28,7 +28,10 @@
    - a. [Use Cases and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Entity Relationship Diagram](#b-entity-relationship-diagram)
    - c. [Data Flow Diagram](#c-data-flow-diagram)
-9. [GUI Mockups](#9-gui-mockups)
+9. [Design](#9-design)
+   - a. [Infrastructure Architecture Design](#a-infrastructure-architecture-design)
+   - b. [GUI Mockups](#b-gui-mockups)
+   - c. [Release Strategy](#c-release-strategy)
 10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
    - a. [Testing Strategy](#a-testing-strategy)
 
@@ -935,9 +938,14 @@ The **Account** class is the primary class in the application and contains six k
 ### **C. Data Flow Diagram**
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
-## Design
 
-### Infrastructure Architecture design
+## 9. Design
+
+### A. **Infrastructure Architecture Design**
+
+##  B. **GUI Mockups**
+
+##  C. **Release Strategy**
 
 <!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
 
@@ -950,13 +958,10 @@ Reference links:
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
 -->
 
-### GUI mockups
 <!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
 
 There should be a mockup for every different view in the application
 -->
-
-### Release strategy
 
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
 -->
