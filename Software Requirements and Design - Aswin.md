@@ -32,6 +32,7 @@
    - a. [Infrastructure Architecture Design](#a-infrastructure-architecture-design)
    - b. [GUI Mockups](#b-gui-mockups)
    - c. [Release Strategy](#c-release-strategy)
+   - d. [Environment Design](#d-environment-design)
 10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
 
 
@@ -945,26 +946,41 @@ The **Account** class is the primary class in the application and contains six k
 
 ###  B. **GUI Mockups**
 
+* Home Page --> 
+
+![Homepage Screenshot](./images/gui_2.png)
+
+* Accounts Page Mockup --> 
+
+![Homepage Screenshot](./images/GUI.png)
+
 ### C. **Release Strategy**
 
-<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
+The release process involves deploying code and infrastructure components in multiple stages to ensure stability and quality. The **GitHub flow strategy** will be adopted to ensure code reviews are performed before merging. The release proceeds in the following sequence:
 
-Reference links:
-- Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
-- Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
-- Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
-- Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
--->
+1. **Local Development Environment**: Initial implementation and testing of new features.
+2. **Cloud Development Environment**: Collaborative development and integration testing on Azure.
+3. **User Acceptance Testing (UAT) Environment**: Final validation by business analysts to ensure the application is ready for production release.
 
-<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
+Deployment is automated using **Azure**, which ensures consistent delivery across all environments, enabling smooth transitions between stages.
 
-There should be a mockup for every different view in the application
--->
+### D. **Environment Design**
 
-<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
--->
+#### 1. Local Development Environment
+- **Purpose**: Implement new features and fix bugs.
+- **Components**:
+  - **Local Server**: Hosts the application locally for testing during development.
+  - **Code Editor**: Allows developers to write and edit code.
+  - **Version Control System**: Manages source code changes and collaboration (e.g., Git).
+
+#### 2. Cloud Development Environment
+- **Purpose**: Facilitate collaboration and integration testing among developers.
+- **Hosting**: Deployed on **Azure** to enable shared access for distributed teams.
+
+#### 3. User Acceptance Testing (UAT) Environment
+- **Purpose**: Validate the application by business analysts before production release.
+- **Configuration**: Designed to mimic the **Production Environment** to ensure reliable testing and validation.
+
 
 ## 10. **Software Quality Assurance (SQA) Requirements**
 
