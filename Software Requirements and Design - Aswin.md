@@ -17,7 +17,7 @@
 4. [Functional Requirements](#4-functional-requirements)
 5. [Interface Requirements](#5-interface-requirements)
 6. [Data Management](#6-data-management)
-7. [Non-functional Requirements](#6-non-functional-requirements)
+7. [Non-functional Requirements](#7-non-functional-requirements)
    - a. [Security, Availability, Reliability, Recoverability, and Business Continuity](#a-security-availability-reliability-recoverability-and-business-continuity)
    - b. [Maintenance and Support](#b-maintenance-and-support)
    - c. [Performance, Capacity, and Scalability](#c-performance-capacity-and-scalability)
@@ -28,6 +28,7 @@
    - c. [Database Modelling](#c-database-modelling)
 9. [Software Quality Assurance (SQA) Requirements](#9-software-quality-assurance-sqa-requirements)
    - a. [Test Plan](#a-test-plan)
+
 
 ---
 
@@ -846,7 +847,7 @@ The **Account** class is the primary class in the application and contains six k
 
 * Models Description -> 
 
-![Homepage Screenshot](./images/Page4.png)
+![Homepage Screenshot](./images/MODELS.png)
 
 ### Entity relationship diagram
 
