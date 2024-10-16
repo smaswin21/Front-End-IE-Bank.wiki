@@ -28,9 +28,10 @@
    - a. [Use Cases and Sequential Model](#a-use-case-and-sequential-model)
    - b. [Entity Relationship Diagram](#b-entity-relationship-diagram)
    - c. [Data Flow Diagram](#c-data-flow-diagram)
-   - d. [Testing Strategy](#d-testing-strategy)
-9. [Software Quality Assurance (SQA) Requirements](#9-software-quality-assurance-sqa-requirements)
-   - a. [Test Plan](#a-test-plan)
+9. [GUI Mockups](#9-gui-mockups)
+10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
+   - a. [Testing Strategy](#a-testing-strategy)
+
 
 
 ---
@@ -934,18 +935,91 @@ The **Account** class is the primary class in the application and contains six k
 ### **C. Data Flow Diagram**
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+## Design
 
-### **D. Testing Strategy**
+### Infrastructure Architecture design
 
-### Overview
+<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
 
-* Comprehensive unit and functional tests have been developed for the backend API to ensure robust functionality and reliability.
+Reference links:
+- Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
+- Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
+- Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
+- Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
+- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
+- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
+-->
 
-* These tests are documented within the Requirements & Design Document to maintain clarity and facilitate future maintenance.
+### GUI mockups
+<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
+
+There should be a mockup for every different view in the application
+-->
+
+### Release strategy
+
+<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
+-->
+
+## 10. **Software Quality Assurance (SQA) Requirements**
+
+Software Quality Assurance (SQA) ensures that the IE Bank Account Management System adheres to the following quality standards:
+
+- **Functional and Unit Testing**: Comprehensive unit tests for the `Account` model and functional tests for the API endpoints.
+  
+- **Continuous Improvement**: Automated test suites are continuously maintained to adapt to new features and requirements.
+  
+- **Security Testing**: Periodic testing of security measures to ensure protection against vulnerabilities.
+  
+- **Performance Testing**: Regular performance tests to ensure the system can handle expected loads.
+
+By following these SQA requirements, we ensure that the system is reliable, secure, and performs as expected in production environments.
+
+### **A. Testing Strategy**
+
+### 1. Testing Approach
+
+Our testing approach for the **IE Bank Account Management System** includes multiple layers to ensure comprehensive coverage:
+
+- **Unit Testing**: 
+  - We utilize `pytest` to test individual components, particularly the `Account` model, in isolation.
+  
+- **Functional Testing**: 
+  - Automated tests verify the correct operation of API endpoints and their responses.
+  
+- **Integration Testing**: 
+  - We test the interaction between system components, such as the API and the database.
+  
+- **User Acceptance Testing (UAT)**: 
+  - Real users interact with the system in a production-like environment to validate usability and functionality.
+
+### 2.  Major Testing Activities
+
+- **Automated Test Suites**: 
+  - Develop and maintain automated test suites to ensure continuous testing coverage.
+  
+- **Continuous Integration (CI) Testing**: 
+  - Run automated tests on each code push using GitHub Actions.
+
+- **Manual Testing**: 
+  - Regular manual testing sessions are conducted for exploratory and edge case testing.
+  
+- **Security and Performance Testing**: 
+  - Perform periodic security and performance tests to ensure reliability and protection against vulnerabilities.
+
+### 3. Testing Tools
+
+- **pytest**: 
+  - Used for unit and functional testing of individual components and API endpoints.
+  
+- **GitHub Actions**: 
+  - Facilitates continuous integration, automating test runs on each code change.
+  
+- **Postman**: 
+  - Used for API testing and documentation, ensuring the API works as expected.
+
 
 ### **Functional Tests**
-
-Functional tests are designed to validate each API endpoint, ensuring they respond correctly to various HTTP requests and handle data appropriately.
 
 #### Test Cases
 
@@ -1036,10 +1110,7 @@ def test_get_account_by_id(testing_client):
 
 ### **Unit Tests**
 
-Unit tests focus on the **Account** model, ensuring that the data attributes and methods behave as expected.
-
 ### Test Cases
-
 
 #### 1. **Create Account**
 
@@ -1100,46 +1171,17 @@ The tests are organized within the backend repository as follows:
 
 Backend Tests Directory: [ie-bank-be/tests](https://github.com/smaswin21/Back-End-IE-Bank/tree/main/tests)
 
-## Design
+### 4. User Acceptance Testing (UAT)
 
-### Infrastructure Architecture design
+- **Objective**: 
+  - Validate usability and ensure the system meets user needs before release.
+  
+- **Methodology**:
+  - Real users will interact with the application in an environment mirroring production.
+  - Tasks will include account creation, transactions, and other core functionality tests.
 
-<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
+- **Assessment**:
+  - Tests will evaluate whether the application meets user expectations.
+  - Discrepancies, unexpected behaviors, or missing functionalities will be documented for resolution before deployment.
 
-Reference links:
-- Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
-- Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
-- Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
-- Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
--->
-
-### GUI mockups
-<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
-
-There should be a mockup for every different view in the application
--->
-
-### Environments design
-
-<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
-
-Describe the purpose of each environments and the components they are made of.
--->
-
-### Release strategy
-
-<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
--->
-
-## Software Quality Assurance (SQA)
-
-### Test plan
-
-<!-- TODO: The following Test Plan sections contain a project-specific description of testing for this project.
-- Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
-- Tests to be Performed: This describe a detailed explanation of the tests that have been planned for the product.
-
-Given the limited time and resources available for testing in this assignment, limit the scope to the tests to be performed on the backend API
--->
+---
