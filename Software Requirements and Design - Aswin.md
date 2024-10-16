@@ -33,6 +33,7 @@
    - b. [GUI Mockups](#b-gui-mockups)
    - c. [Release Strategy](#c-release-strategy)
    - d. [Environment Design](#d-environment-design)
+   - e. [Git Workflow Strategy](#e-git-workflow-strategy)
 10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
 
 
