@@ -35,8 +35,6 @@
 10. [Software Quality Assurance (SQA) Requirements](#10-software-quality-assurance-sqa-requirements)
    - a. [Testing Strategy](#a-testing-strategy)
 
-
-
 ---
 
 ## **1. Introduction**
